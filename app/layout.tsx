@@ -22,6 +22,16 @@ export const metadata: Metadata = {
   authors: [{ name: siteConfig.name, url: siteConfig.url }],
   creator: siteConfig.name,
   publisher: siteConfig.name,
+  icons: {
+    icon: [
+      { url: siteConfig.icons.favicon, sizes: "32x32", type: "image/x-icon" },
+      { url: siteConfig.icons.icon, sizes: "192x192", type: "image/png" },
+    ],
+    shortcut: siteConfig.icons.favicon,
+    apple: [
+      { url: siteConfig.icons.apple, sizes: "180x180", type: "image/png" },
+    ],
+  },
   alternates: {
     canonical: absoluteUrl("/"),
   },

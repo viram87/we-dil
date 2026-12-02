@@ -49,6 +49,11 @@ export const siteConfig = {
   verification: {
     google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION?.trim() || "",
   },
+  icons: {
+    favicon: `${basePath}/favicon.ico`,
+    icon: `${basePath}/icon.png`,
+    apple: `${basePath}/apple-icon.png`,
+  },
   logos: {
     transparent: `${basePath}/Digital_India_Line_6000px_Transparent.png`,
     solid: `${basePath}/Digital_India_Line_6000px.jpg`,
