@@ -120,7 +120,7 @@ export default function HomePage() {
                   href="/services"
                   className="group inline-flex items-center gap-2 rounded-full bg-dil-navy px-7 py-3.5 text-sm font-semibold text-white shadow-md transition-all duration-300 hover:-translate-y-0.5 hover:bg-dil-saffron hover:shadow-lg"
                 >
-                  Explore Our 5 Services
+                  Explore Our Services
                   <ArrowRightIcon className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" />
                 </Link>
                 <Link
