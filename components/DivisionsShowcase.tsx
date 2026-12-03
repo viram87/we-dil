@@ -16,9 +16,9 @@ export function DivisionsShowcase() {
   }[active.accent];
 
   const accentButton = {
-    saffron: "bg-dil-saffron hover:bg-orange-500",
-    navy: "bg-dil-navy hover:bg-dil-saffron",
-    green: "bg-dil-green hover:bg-emerald-600",
+    saffron: "bg-dil-saffron-ink hover:bg-orange-700",
+    navy: "bg-dil-navy hover:bg-dil-saffron-ink",
+    green: "bg-dil-green-ink hover:bg-emerald-800",
   }[active.accent];
 
   return (
@@ -37,7 +37,7 @@ export function DivisionsShowcase() {
         </div>
         <Link
           href="/services"
-          className="inline-flex items-center gap-1.5 text-sm font-semibold text-dil-navy transition-all duration-150 hover:text-dil-saffron active:scale-[0.97]"
+          className="inline-flex items-center gap-1.5 text-sm font-semibold text-dil-navy transition-all duration-150 hover:text-dil-saffron-ink active:scale-[0.97]"
         >
           View all services
           <ArrowRightIcon className="h-4 w-4" />
@@ -99,7 +99,7 @@ export function DivisionsShowcase() {
             <h3 className="mt-5 text-2xl font-extrabold leading-[1.15] tracking-[-0.02em] text-dil-navy sm:text-3xl">
               {active.title}
             </h3>
-            <p className="mt-2 text-sm font-semibold text-dil-saffron">
+            <p className="mt-2 text-sm font-semibold text-dil-saffron-ink">
               {active.tagline}
             </p>
             <p className="mt-4 text-sm leading-relaxed text-slate-600 sm:text-base">

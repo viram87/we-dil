@@ -18,6 +18,12 @@ const navLinks = [
 export function Navbar() {
   const pathname = usePathname();
   const [mobileOpen, setMobileOpen] = useState(false);
+  const [servicesOpen, setServicesOpen] = useState(false);
+
+  const closeMobile = () => {
+    setMobileOpen(false);
+    setServicesOpen(false);
+  };
 
   const isActive = (href: string) => {
     if (href === "/") return pathname === "/";
@@ -73,7 +79,7 @@ export function Navbar() {
                           {service.title}
                         </div>
                         <div className="line-clamp-1 text-xs text-slate-500">
-                          {service.shortTitle}
+                          {service.tagline}
                         </div>
                       </Link>
                     ))}
@@ -99,7 +105,7 @@ export function Navbar() {
         <div className="hidden items-center gap-3 md:flex">
           <Link
             href="/contact"
-            className="group inline-flex items-center gap-2 rounded-full bg-dil-navy px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition-all duration-300 hover:-translate-y-0.5 hover:bg-dil-saffron hover:shadow-md"
+            className="group inline-flex items-center gap-2 rounded-full bg-dil-navy px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition-all duration-300 hover:-translate-y-0.5 hover:bg-dil-saffron-ink hover:shadow-md"
           >
             Start a Project
             <ArrowRightIcon className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-0.5" />
@@ -109,8 +115,8 @@ export function Navbar() {
         {/* Mobile Menu Button */}
         <button
           type="button"
-          onClick={() => setMobileOpen((prev) => !prev)}
-          className="inline-flex items-center justify-center rounded-xl p-2 text-slate-700 transition-colors hover:bg-slate-100 md:hidden"
+          onClick={() => (mobileOpen ? closeMobile() : setMobileOpen(true))}
+          className="inline-flex h-11 w-11 items-center justify-center rounded-xl text-slate-700 transition-colors hover:bg-slate-100 md:hidden"
           aria-expanded={mobileOpen}
           aria-label={mobileOpen ? "Close navigation menu" : "Open navigation menu"}
         >
@@ -126,39 +132,83 @@ export function Navbar() {
       {mobileOpen && (
         <div className="border-t border-slate-200 bg-white px-4 pb-6 pt-3 md:hidden">
           <nav className="flex flex-col gap-1" aria-label="Mobile">
-            {navLinks.map((link) => (
-              <Link
-                key={link.href}
-                href={link.href}
-                onClick={() => setMobileOpen(false)}
-                className={`rounded-xl px-4 py-2.5 text-base font-medium transition-colors ${
-                  isActive(link.href)
-                    ? "bg-dil-navy/10 text-dil-navy font-semibold"
-                    : "text-slate-700 hover:bg-slate-50"
-                }`}
-              >
-                {link.label}
-              </Link>
-            ))}
-            <div className="my-2 border-t border-slate-100 pt-2">
-              <p className="px-4 pb-1 text-xs font-semibold tracking-wider text-slate-400 uppercase">
-                Our 5 Verticals
-              </p>
-              {services.map((service) => (
+            {navLinks.map((link) =>
+              link.hasDropdown ? (
+                <div key={link.href}>
+                  <button
+                    type="button"
+                    onClick={() => setServicesOpen((prev) => !prev)}
+                    aria-expanded={servicesOpen}
+                    aria-controls="mobile-services-menu"
+                    className={`flex w-full items-center justify-between rounded-xl px-4 py-3 text-left text-base font-medium transition-colors ${
+                      isActive(link.href)
+                        ? "bg-dil-navy/10 text-dil-navy font-semibold"
+                        : "text-slate-700 hover:bg-slate-50"
+                    }`}
+                  >
+                    {link.label}
+                    <ChevronDownIcon
+                      className={`h-5 w-5 transition-transform duration-200 ${
+                        servicesOpen ? "rotate-180" : ""
+                      }`}
+                    />
+                  </button>
+                  <div
+                    id="mobile-services-menu"
+                    className={`grid transition-all duration-300 ease-in-out ${
+                      servicesOpen
+                        ? "grid-rows-[1fr] opacity-100"
+                        : "grid-rows-[0fr] opacity-0"
+                    }`}
+                  >
+                    <div className="overflow-hidden">
+                      <div className="ml-4 mt-1 flex flex-col border-l-2 border-slate-100 pl-2">
+                        <Link
+                          href={link.href}
+                          onClick={closeMobile}
+                          tabIndex={servicesOpen ? undefined : -1}
+                          className="rounded-xl px-4 py-3 text-sm font-semibold text-dil-navy hover:bg-slate-50"
+                        >
+                          All Services
+                        </Link>
+                        {services.map((service) => (
+                          <Link
+                            key={service.slug}
+                            href={`/services/${service.slug}`}
+                            onClick={closeMobile}
+                            tabIndex={servicesOpen ? undefined : -1}
+                            className={`rounded-xl px-4 py-3 text-sm transition-colors hover:bg-slate-50 hover:text-dil-navy ${
+                              pathname?.startsWith(`/services/${service.slug}`)
+                                ? "font-semibold text-dil-navy"
+                                : "text-slate-600"
+                            }`}
+                          >
+                            {service.title}
+                          </Link>
+                        ))}
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              ) : (
                 <Link
-                  key={service.slug}
-                  href={`/services/${service.slug}`}
-                  onClick={() => setMobileOpen(false)}
-                  className="block rounded-xl px-4 py-2 text-sm text-slate-600 hover:bg-slate-50 hover:text-dil-navy"
+                  key={link.href}
+                  href={link.href}
+                  onClick={closeMobile}
+                  className={`rounded-xl px-4 py-3 text-base font-medium transition-colors ${
+                    isActive(link.href)
+                      ? "bg-dil-navy/10 text-dil-navy font-semibold"
+                      : "text-slate-700 hover:bg-slate-50"
+                  }`}
                 >
-                  {service.title}
+                  {link.label}
                 </Link>
-              ))}
-            </div>
+              )
+            )}
             <Link
               href="/contact"
-              onClick={() => setMobileOpen(false)}
-              className="mt-2 inline-flex items-center justify-center gap-2 rounded-full bg-dil-navy px-5 py-3 text-sm font-semibold text-white transition-colors hover:bg-dil-saffron"
+              onClick={closeMobile}
+              className="mt-3 inline-flex items-center justify-center gap-2 rounded-full bg-dil-navy px-5 py-3.5 text-sm font-semibold text-white transition-colors hover:bg-dil-saffron-ink"
             >
               Start a Project
               <ArrowRightIcon className="h-4 w-4" />

@@ -46,7 +46,7 @@ export function Footer() {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="Instagram"
-                  className="inline-flex h-9 w-9 items-center justify-center rounded-xl border border-slate-700 bg-slate-900/60 text-slate-300 transition-colors hover:border-dil-saffron hover:text-dil-saffron"
+                  className="inline-flex h-10 w-10 items-center justify-center rounded-xl border border-slate-700 bg-slate-900/60 text-slate-300 transition-colors hover:border-dil-saffron hover:text-dil-saffron"
                 >
                   <InstagramIcon className="h-4 w-4" />
                 </a>
@@ -57,7 +57,7 @@ export function Footer() {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="LinkedIn"
-                  className="inline-flex h-9 w-9 items-center justify-center rounded-xl border border-slate-700 bg-slate-900/60 text-slate-300 transition-colors hover:border-sky-400 hover:text-sky-400"
+                  className="inline-flex h-10 w-10 items-center justify-center rounded-xl border border-slate-700 bg-slate-900/60 text-slate-300 transition-colors hover:border-sky-400 hover:text-sky-400"
                 >
                   <LinkedInIcon className="h-4 w-4" />
                 </a>
@@ -70,12 +70,12 @@ export function Footer() {
             <h3 className="text-sm font-semibold tracking-wider text-white uppercase">
               Our Services
             </h3>
-            <ul className="mt-4 space-y-2.5 text-sm">
+            <ul className="mt-3 space-y-0.5 text-sm">
               {services.map((service) => (
                 <li key={service.slug}>
                   <Link
                     href={`/services/${service.slug}`}
-                    className="text-slate-300 transition-colors hover:text-dil-saffron"
+                    className="inline-block py-1.5 text-slate-300 transition-colors hover:text-dil-saffron"
                   >
                     {service.title}
                   </Link>
@@ -89,11 +89,11 @@ export function Footer() {
             <h3 className="text-sm font-semibold tracking-wider text-white uppercase">
               Company
             </h3>
-            <ul className="mt-4 space-y-2.5 text-sm">
+            <ul className="mt-3 space-y-0.5 text-sm">
               <li>
                 <Link
                   href="/"
-                  className="text-slate-300 transition-colors hover:text-dil-saffron"
+                  className="inline-block py-1.5 text-slate-300 transition-colors hover:text-dil-saffron"
                 >
                   Home
                 </Link>
@@ -101,7 +101,7 @@ export function Footer() {
               <li>
                 <Link
                   href="/services"
-                  className="text-slate-300 transition-colors hover:text-dil-saffron"
+                  className="inline-block py-1.5 text-slate-300 transition-colors hover:text-dil-saffron"
                 >
                   Our Services
                 </Link>
@@ -109,7 +109,7 @@ export function Footer() {
               <li>
                 <Link
                   href="/about"
-                  className="text-slate-300 transition-colors hover:text-dil-saffron"
+                  className="inline-block py-1.5 text-slate-300 transition-colors hover:text-dil-saffron"
                 >
                   About DIL
                 </Link>
@@ -117,7 +117,7 @@ export function Footer() {
               <li>
                 <Link
                   href="/contact"
-                  className="text-slate-300 transition-colors hover:text-dil-saffron"
+                  className="inline-block py-1.5 text-slate-300 transition-colors hover:text-dil-saffron"
                 >
                   Contact &amp; Quote
                 </Link>
@@ -130,28 +130,28 @@ export function Footer() {
             <h3 className="text-sm font-semibold tracking-wider text-white uppercase">
               Get in Touch
             </h3>
-            <ul className="mt-4 space-y-3 text-sm text-slate-300">
-              <li className="flex items-start gap-2.5">
-                <MailIcon className="mt-0.5 h-4 w-4 shrink-0 text-dil-saffron" />
+            <ul className="mt-3 space-y-0.5 text-sm text-slate-300">
+              <li className="flex items-center gap-2.5">
+                <MailIcon className="h-4 w-4 shrink-0 text-dil-saffron" />
                 <a
                   href={`mailto:${siteConfig.contact.email}`}
-                  className="transition-colors hover:text-white"
+                  className="inline-block py-1.5 transition-colors hover:text-white"
                 >
                   {siteConfig.contact.email}
                 </a>
               </li>
-              <li className="flex items-start gap-2.5">
-                <PhoneIcon className="mt-0.5 h-4 w-4 shrink-0 text-dil-green" />
+              <li className="flex items-center gap-2.5">
+                <PhoneIcon className="h-4 w-4 shrink-0 text-dil-green" />
                 <a
                   href={`tel:${siteConfig.contact.phone.replace(/\s+/g, "")}`}
-                  className="transition-colors hover:text-white"
+                  className="inline-block py-1.5 transition-colors hover:text-white"
                 >
                   {siteConfig.contact.phone}
                 </a>
               </li>
-              <li className="flex items-start gap-2.5">
-                <MapPinIcon className="mt-0.5 h-4 w-4 shrink-0 text-sky-400" />
-                <span>{siteConfig.contact.address}</span>
+              <li className="flex items-center gap-2.5">
+                <MapPinIcon className="h-4 w-4 shrink-0 text-sky-400" />
+                <span className="py-1.5">{siteConfig.contact.address}</span>
               </li>
             </ul>
           </div>

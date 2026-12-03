@@ -11,12 +11,9 @@ export function ContactForm() {
   const [phone, setPhone] = useState("");
   const [service, setService] = useState(services[0].title);
   const [message, setMessage] = useState("");
-  const [submitted, setSubmitted] = useState(false);
-
-  const handleSubmit = (e: FormEvent<HTMLFormElement>) => {
-    e.preventDefault();
-    setSubmitted(true);
-  };
+  const [status, setStatus] = useState<
+    "idle" | "sending" | "sent" | "draft" | "error"
+  >("idle");
 
   const mailtoHref = `mailto:${siteConfig.contact.email}?subject=${encodeURIComponent(
     `[${service}] Project Inquiry from ${name || "Client"}`,
@@ -24,39 +21,80 @@ export function ContactForm() {
     `Name: ${name}\nEmail: ${email}\nPhone: ${phone}\nService: ${service}\n\nDetails:\n${message}`,
   )}`;
 
-  if (submitted) {
+  const resetForm = () => {
+    setStatus("idle");
+    setName("");
+    setEmail("");
+    setPhone("");
+    setMessage("");
+  };
+
+  const handleSubmit = async (e: FormEvent<HTMLFormElement>) => {
+    e.preventDefault();
+    const botcheck = new FormData(e.currentTarget).get("botcheck");
+
+    setStatus("sending");
+    try {
+      const res = await fetch(`${siteConfig.basePath}/api/contact/`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ name, email, phone, service, message, botcheck }),
+      });
+      if (res.ok) {
+        setStatus("sent");
+      } else if (res.status === 503) {
+        // Email not configured on the server yet: fall back to a mail draft.
+        setStatus("draft");
+      } else {
+        setStatus("error");
+      }
+    } catch {
+      setStatus("error");
+    }
+  };
+
+  if (status === "sent" || status === "draft") {
+    const sent = status === "sent";
     return (
-      <div className="rounded-3xl border border-dil-green/30 bg-emerald-50/70 p-8 text-center">
+      <div
+        role="status"
+        className="rounded-3xl border border-dil-green/30 bg-emerald-50/70 p-8 text-center"
+      >
         <div className="mx-auto mb-4 flex h-14 w-14 items-center justify-center rounded-full bg-dil-green/15 text-dil-green">
           <CheckCircleIcon className="h-8 w-8" />
         </div>
         <h3 className="text-2xl font-bold text-dil-navy">
           Thank you, {name || "Friend"}!
         </h3>
-        <p className="mx-auto mt-2 max-w-md text-sm leading-relaxed text-slate-600">
-          Your inquiry for{" "}
-          <span className="font-semibold text-dil-navy">{service}</span> is
-          ready. Click below to send it directly via your email client, or reach
-          us at{" "}
-          <span className="font-semibold">{siteConfig.contact.email}</span>.
-        </p>
+        {sent ? (
+          <p className="mx-auto mt-2 max-w-md text-sm leading-relaxed text-slate-600">
+            We&apos;ve received your inquiry for{" "}
+            <span className="font-semibold text-dil-navy">{service}</span>. Our
+            team will get back to you at{" "}
+            <span className="font-semibold">{email}</span> shortly.
+          </p>
+        ) : (
+          <p className="mx-auto mt-2 max-w-md text-sm leading-relaxed text-slate-600">
+            Your inquiry for{" "}
+            <span className="font-semibold text-dil-navy">{service}</span> is
+            ready. Click below to send it directly via your email client, or
+            reach us at{" "}
+            <span className="font-semibold">{siteConfig.contact.email}</span>.
+          </p>
+        )}
         <div className="mt-6 flex flex-wrap items-center justify-center gap-3">
-          <a
-            href={mailtoHref}
-            className="inline-flex items-center gap-2 rounded-full bg-dil-navy px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-dil-saffron"
-          >
-            Open Email Draft
-            <ArrowRightIcon className="h-4 w-4" />
-          </a>
+          {!sent && (
+            <a
+              href={mailtoHref}
+              className="inline-flex items-center gap-2 rounded-full bg-dil-navy px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-dil-saffron-ink"
+            >
+              Open Email Draft
+              <ArrowRightIcon className="h-4 w-4" />
+            </a>
+          )}
           <button
             type="button"
-            onClick={() => {
-              setSubmitted(false);
-              setName("");
-              setEmail("");
-              setPhone("");
-              setMessage("");
-            }}
+            onClick={resetForm}
             className="rounded-full border border-slate-300 bg-white px-5 py-3 text-sm font-semibold text-slate-700 transition-colors hover:bg-slate-50"
           >
             Send Another Inquiry
@@ -68,6 +106,15 @@ export function ContactForm() {
 
   return (
     <form onSubmit={handleSubmit} className="space-y-5">
+      {/* Spam trap — hidden from people, bots fill it in */}
+      <input
+        type="checkbox"
+        name="botcheck"
+        tabIndex={-1}
+        autoComplete="off"
+        aria-hidden="true"
+        className="hidden"
+      />
       <div className="grid gap-5 sm:grid-cols-2">
         <div>
           <label
@@ -169,12 +216,28 @@ export function ContactForm() {
         />
       </div>
 
+      {status === "error" && (
+        <p
+          role="alert"
+          className="rounded-xl border border-red-200 bg-red-50 px-4 py-3 text-sm text-red-700"
+        >
+          Sorry, your message couldn&apos;t be sent. Please try again, or{" "}
+          <a href={mailtoHref} className="font-semibold underline">
+            email us directly
+          </a>
+          .
+        </p>
+      )}
+
       <button
         type="submit"
-        className="group inline-flex w-full items-center justify-center gap-2 rounded-full bg-dil-navy px-7 py-3.5 text-sm font-semibold text-white shadow-sm transition-all duration-300 hover:bg-dil-saffron hover:shadow-md sm:w-auto"
+        disabled={status === "sending"}
+        className="group inline-flex w-full items-center justify-center gap-2 rounded-full bg-dil-navy px-7 py-3.5 text-sm font-semibold text-white shadow-sm transition-all duration-300 hover:bg-dil-saffron-ink hover:shadow-md disabled:cursor-wait disabled:opacity-70 sm:w-auto"
       >
-        Send Inquiry
-        <ArrowRightIcon className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" />
+        {status === "sending" ? "Sending…" : "Send Inquiry"}
+        {status !== "sending" && (
+          <ArrowRightIcon className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" />
+        )}
       </button>
     </form>
   );

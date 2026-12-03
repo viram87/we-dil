@@ -121,11 +121,11 @@ export default async function ServiceDetailPage({
             aria-label="Breadcrumb"
             className="mb-6 flex items-center gap-2 text-xs font-medium text-slate-500"
           >
-            <Link href="/" className="hover:text-dil-navy">
+            <Link href="/" className="-my-2 inline-block py-2 hover:text-dil-navy">
               Home
             </Link>
             <span>/</span>
-            <Link href="/services" className="hover:text-dil-navy">
+            <Link href="/services" className="-my-2 inline-block py-2 hover:text-dil-navy">
               Services
             </Link>
             <span>/</span>
@@ -138,10 +138,10 @@ export default async function ServiceDetailPage({
                 <div className="inline-flex h-14 w-14 items-center justify-center rounded-2xl bg-dil-navy text-white shadow-md">
                   <ServiceIcon name={service.icon} className="h-7 w-7" />
                 </div>
-                <h1 className="mt-5 text-3xl font-extrabold tracking-tight text-dil-navy sm:text-5xl">
+                <h1 className="mt-5 text-4xl font-extrabold tracking-tight text-dil-navy sm:text-5xl">
                   {service.title}
                 </h1>
-                <p className="mt-3 text-base font-semibold text-dil-saffron sm:text-lg">
+                <p className="mt-3 text-base font-semibold text-dil-saffron-ink sm:text-lg">
                   {service.tagline}
                 </p>
                 <p className="mt-5 text-base leading-relaxed text-slate-600">
@@ -150,7 +150,7 @@ export default async function ServiceDetailPage({
                 <div className="mt-8 flex flex-wrap gap-4">
                   <Link
                     href="/contact"
-                    className="group inline-flex items-center gap-2 rounded-full bg-dil-navy px-7 py-3.5 text-sm font-semibold text-white shadow-sm transition-all hover:-translate-y-0.5 hover:bg-dil-saffron"
+                    className="group inline-flex items-center gap-2 rounded-full bg-dil-navy px-7 py-3.5 text-sm font-semibold text-white shadow-sm transition-all hover:-translate-y-0.5 hover:bg-dil-saffron-ink"
                   >
                     Discuss Your {service.shortTitle} Needs
                     <ArrowRightIcon className="h-4 w-4 transition-transform group-hover:translate-x-1" />
@@ -199,9 +199,9 @@ export default async function ServiceDetailPage({
       </section>
 
       {/* Deliverables Grid */}
-      <section className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 pt-4 pb-12 sm:pt-6 sm:pb-14 lg:pt-8 lg:pb-16">
+      <section className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-12 sm:py-14 lg:py-16">
         <Reveal>
-          <h2 className="text-2xl font-extrabold text-dil-navy sm:text-3xl">
+          <h2 className="text-3xl font-extrabold tracking-tight text-dil-navy sm:text-4xl">
             What&apos;s Included
           </h2>
         </Reveal>
@@ -222,10 +222,10 @@ export default async function ServiceDetailPage({
       </section>
 
       {/* Execution Process */}
-      <section className="pt-4 pb-12 sm:pt-6 sm:pb-14 lg:pt-8 lg:pb-16">
+      <section className="py-12 sm:py-14 lg:py-16">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <Reveal>
-            <h2 className="text-2xl font-extrabold text-dil-navy sm:text-3xl">
+            <h2 className="text-3xl font-extrabold tracking-tight text-dil-navy sm:text-4xl">
               How We Deliver {service.shortTitle}
             </h2>
           </Reveal>
@@ -233,7 +233,7 @@ export default async function ServiceDetailPage({
             {service.process.map((step, idx) => (
               <Reveal key={step.step} delayMs={idx * 80}>
                 <div className="h-full rounded-3xl border border-slate-200 bg-white p-7 shadow-sm">
-                  <span className="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-dil-saffron font-mono text-sm font-bold text-white">
+                  <span className="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-dil-saffron-ink font-mono text-sm font-bold text-white">
                     {step.step}
                   </span>
                   <h3 className="mt-4 text-lg font-bold text-dil-navy">
@@ -252,7 +252,7 @@ export default async function ServiceDetailPage({
       {/* Other Services */}
       <section className="bg-slate-50 py-12 sm:py-14 lg:py-16">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <h2 className="text-xl font-bold text-dil-navy">
+          <h2 className="text-3xl font-extrabold tracking-tight text-dil-navy sm:text-4xl">
             Explore Other DIL Verticals
           </h2>
           <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:mt-12 lg:grid-cols-4">

@@ -39,7 +39,7 @@ export default function ServicesPage() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <Reveal>
             <div className="max-w-3xl">
-              <p className="text-xs font-bold tracking-widest text-dil-saffron uppercase">
+              <p className="text-xs font-bold tracking-widest text-dil-saffron-ink uppercase">
                 {siteConfig.pronunciation}
               </p>
               <h1 className="mt-3 text-4xl font-extrabold tracking-tight text-dil-navy sm:text-5xl">
@@ -63,7 +63,7 @@ export default function ServicesPage() {
                       <span className="inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-dil-navy/10 text-dil-navy transition-colors group-hover:bg-dil-navy group-hover:text-white">
                         <ServiceIcon name={service.icon} className="h-6 w-6" />
                       </span>
-                      <span className="font-mono text-xs font-bold tracking-wider text-slate-400 uppercase">
+                      <span className="font-mono text-xs font-bold tracking-wider text-slate-500 uppercase">
                         0{idx + 1} / Vertical
                       </span>
                     </div>
@@ -71,7 +71,7 @@ export default function ServicesPage() {
                     <h2 className="mt-5 text-2xl font-extrabold text-dil-navy sm:text-3xl">
                       {service.title}
                     </h2>
-                    <p className="mt-2 text-sm font-semibold text-dil-saffron">
+                    <p className="mt-2 text-sm font-semibold text-dil-saffron-ink">
                       {service.tagline}
                     </p>
                     <p className="mt-4 text-sm leading-relaxed text-slate-600 sm:text-base">
@@ -81,7 +81,7 @@ export default function ServicesPage() {
                     <div className="mt-6 flex flex-wrap gap-3">
                       <Link
                         href={`/services/${service.slug}`}
-                        className="inline-flex items-center gap-2 rounded-full bg-dil-navy px-6 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-dil-saffron"
+                        className="inline-flex items-center gap-2 rounded-full bg-dil-navy px-6 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-dil-saffron-ink"
                       >
                         Explore {service.shortTitle}
                         <ArrowRightIcon className="h-4 w-4" />

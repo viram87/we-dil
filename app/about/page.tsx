@@ -50,12 +50,12 @@ export default function AboutPage() {
     <>
       <JsonLd data={aboutJsonLd} />
 
-      <section className="bg-gradient-to-b from-slate-50 to-white py-12 sm:py-14 lg:py-16">
+      <section className="overflow-x-clip bg-gradient-to-b from-slate-50 to-white py-12 sm:py-14 lg:py-16">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid items-center gap-12 lg:grid-cols-12">
             <div className="lg:col-span-7">
               <Reveal>
-                <p className="text-xs font-bold tracking-widest text-dil-saffron uppercase">
+                <p className="text-xs font-bold tracking-widest text-dil-saffron-ink uppercase">
                   Who We Are
                 </p>
                 <h1 className="mt-3 text-4xl font-extrabold tracking-tight text-dil-navy sm:text-5xl">
@@ -78,7 +78,7 @@ export default function AboutPage() {
                 <div className="mt-8 flex flex-wrap gap-4">
                   <Link
                     href="/services"
-                    className="group inline-flex items-center gap-2 rounded-full bg-dil-navy px-7 py-3.5 text-sm font-semibold text-white transition-all hover:bg-dil-saffron"
+                    className="group inline-flex items-center gap-2 rounded-full bg-dil-navy px-7 py-3.5 text-sm font-semibold text-white transition-all hover:bg-dil-saffron-ink"
                   >
                     Explore Our Services
                     <ArrowRightIcon className="h-4 w-4 transition-transform group-hover:translate-x-1" />
@@ -142,7 +142,7 @@ export default function AboutPage() {
       {/* Values */}
       <section className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-12 sm:py-14 lg:py-16">
         <Reveal>
-          <h2 className="text-2xl font-extrabold text-dil-navy sm:text-3xl">
+          <h2 className="text-3xl font-extrabold tracking-tight text-dil-navy sm:text-4xl">
             Our Guiding Principles
           </h2>
         </Reveal>
@@ -165,10 +165,10 @@ export default function AboutPage() {
       <section className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-12 sm:py-14 lg:py-16">
         <div className="grid items-center gap-10 lg:grid-cols-12 lg:gap-16">
           <Reveal className="lg:col-span-5">
-            <p className="text-xs font-bold tracking-widest text-dil-saffron uppercase">
+            <p className="text-xs font-bold tracking-widest text-dil-saffron-ink uppercase">
               By the Numbers
             </p>
-            <h2 className="mt-3 text-2xl font-extrabold tracking-tight text-dil-navy sm:text-3xl">
+            <h2 className="mt-3 text-3xl font-extrabold tracking-tight text-dil-navy sm:text-4xl">
               One team, measurable impact
             </h2>
             <p className="mt-4 text-base leading-relaxed text-slate-600">
@@ -201,7 +201,7 @@ export default function AboutPage() {
       {/* Divisions */}
       <section className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-12 sm:py-14 lg:py-16">
         <Reveal delayMs={120}>
-          <div className="relative overflow-hidden rounded-[2rem] border border-slate-200/80 bg-gradient-to-b from-white to-slate-50/80 p-6 shadow-[0_20px_50px_-20px_rgba(8,36,91,0.15)] sm:p-10 lg:p-12">
+          <div className="relative overflow-clip rounded-[2rem] border border-slate-200/80 bg-gradient-to-b from-white to-slate-50/80 p-6 shadow-[0_20px_50px_-20px_rgba(8,36,91,0.15)] sm:p-10 lg:p-12">
             <div
               aria-hidden
               className="pointer-events-none absolute -left-24 -top-24 h-64 w-64 rounded-full bg-dil-saffron/10 blur-3xl"
@@ -212,11 +212,11 @@ export default function AboutPage() {
             />
 
             <div className="relative mx-auto max-w-2xl text-center">
-              <span className="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-white px-3 py-1 text-xs font-semibold uppercase tracking-[0.14em] text-dil-saffron shadow-sm">
+              <span className="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-white px-3 py-1 text-xs font-semibold uppercase tracking-[0.14em] text-dil-saffron-ink shadow-sm">
                 <span className="h-1.5 w-1.5 rounded-full bg-dil-saffron" />
                 What we do
               </span>
-              <h2 className="mt-4 text-2xl font-extrabold tracking-[-0.02em] text-dil-navy sm:text-4xl">
+              <h2 className="mt-3 text-3xl font-extrabold tracking-tight text-dil-navy sm:text-4xl">
                 Our 5 Integrated Divisions
               </h2>
               <p className="mx-auto mt-3 max-w-md text-sm text-balance text-slate-600 sm:text-base">
@@ -225,14 +225,14 @@ export default function AboutPage() {
               </p>
             </div>
 
-            <div className="relative mt-10 lg:mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-5">
+            <div className="relative mt-10 grid gap-5 sm:grid-cols-2 lg:mt-12 lg:grid-cols-6 xl:grid-cols-5">
               {services.map((s, idx) => {
                 const accent = {
                   saffron: {
                     bar: "bg-dil-saffron",
                     tint: "from-orange-50/30",
                     icon: "bg-orange-100/80 text-dil-saffron ring-orange-200/70",
-                    text: "text-dil-saffron",
+                    text: "text-dil-saffron-ink",
                     hoverBorder: "hover:border-dil-saffron/40",
                   },
                   navy: {
@@ -246,7 +246,7 @@ export default function AboutPage() {
                     bar: "bg-dil-green",
                     tint: "from-emerald-50/30",
                     icon: "bg-emerald-100/80 text-dil-green ring-emerald-200/70",
-                    text: "text-dil-green",
+                    text: "text-dil-green-ink",
                     hoverBorder: "hover:border-dil-green/40",
                   },
                 }[s.accent];
@@ -256,7 +256,11 @@ export default function AboutPage() {
                     key={s.slug}
                     href={`/services/${s.slug}`}
                     className={`group relative flex h-full flex-col overflow-hidden rounded-2xl border border-slate-200/80 bg-gradient-to-b ${accent.tint} to-white p-5 shadow-sm transition-all duration-300 ease-out hover:-translate-y-1.5 hover:shadow-xl hover:shadow-slate-900/10 ${accent.hoverBorder} active:scale-[0.98] ${
-                      idx === 4 ? "sm:col-span-2 lg:col-span-1" : ""
+                      idx < 3
+                        ? "lg:col-span-2 xl:col-span-1"
+                        : idx === 3
+                          ? "lg:col-span-3 xl:col-span-1"
+                          : "sm:col-span-2 lg:col-span-3 xl:col-span-1"
                     }`}
                   >
                     <span

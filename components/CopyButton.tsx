@@ -27,7 +27,7 @@ export function CopyButton({ value, label }: CopyButtonProps) {
       onClick={handleCopy}
       aria-label={copied ? `${label} copied` : `Copy ${label}`}
       title={copied ? "Copied!" : `Copy ${label}`}
-      className={`ml-auto inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-xl border transition-all ${
+      className={`ml-auto inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border transition-all ${
         copied
           ? "border-dil-green/40 bg-emerald-50 text-dil-green"
           : "border-slate-200 bg-white text-slate-500 hover:border-dil-navy/30 hover:text-dil-navy"

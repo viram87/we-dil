@@ -7,6 +7,9 @@
   --dil-navy-dark: #041538;
   --dil-saffron: #f47920;
   --dil-green: #0b9444;
+  /* Deeper shades for text & white-on-colour buttons (WCAG AA 4.5:1) */
+  --dil-saffron-ink: #b9510b;
+  --dil-green-ink: #087a38;
   --font-geist-sans: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont,
     "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   --font-geist-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas,
@@ -20,6 +23,8 @@
   --color-dil-navy-dark: var(--dil-navy-dark);
   --color-dil-saffron: var(--dil-saffron);
   --color-dil-green: var(--dil-green);
+  --color-dil-saffron-ink: var(--dil-saffron-ink);
+  --color-dil-green-ink: var(--dil-green-ink);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
 }
@@ -160,5 +165,8 @@ body {
   .animate-spin-slow,
   .animate-spin-slower-reverse {
     animation: none !important;
+  }
+  .animate-pulse-ring {
+    opacity: 0;
   }
 }

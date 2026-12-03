@@ -89,7 +89,7 @@ export default function HomePage() {
               <h1 className="mt-6 text-4xl font-extrabold tracking-tight text-dil-navy sm:text-5xl lg:text-6xl lg:leading-[1.08]">
                 Where Digital Craft Meets{" "}
                 <span className="tricolor-gradient-text">
-                  Real-World Experiences
+                  Real&#8209;World Experiences
                 </span>
               </h1>
             </Reveal>
@@ -118,7 +118,7 @@ export default function HomePage() {
               <div className="mt-8 flex flex-wrap items-center gap-4">
                 <Link
                   href="/services"
-                  className="group inline-flex items-center gap-2 rounded-full bg-dil-navy px-7 py-3.5 text-sm font-semibold text-white shadow-md transition-all duration-300 hover:-translate-y-0.5 hover:bg-dil-saffron hover:shadow-lg"
+                  className="group inline-flex items-center gap-2 rounded-full bg-dil-navy px-7 py-3.5 text-sm font-semibold text-white shadow-md transition-all duration-300 hover:-translate-y-0.5 hover:bg-dil-saffron-ink hover:shadow-lg"
                 >
                   Explore Our Services
                   <ArrowRightIcon className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" />
@@ -175,7 +175,7 @@ export default function HomePage() {
                   <div className="mt-6 grid grid-cols-2 gap-2.5 text-xs font-semibold">
                     <Link
                       href="/services/digital-marketing-and-branding"
-                      className="rounded-xl border border-orange-200/80 bg-orange-50/70 px-3 py-2 text-dil-saffron transition-transform hover:-translate-y-0.5"
+                      className="rounded-xl border border-orange-200/80 bg-orange-50/70 px-3 py-2 text-dil-saffron-ink transition-transform hover:-translate-y-0.5"
                     >
                       Marketing &amp; Branding
                     </Link>
@@ -193,7 +193,7 @@ export default function HomePage() {
                     </Link>
                     <Link
                       href="/services/travel-and-tourism"
-                      className="rounded-xl border border-emerald-200/80 bg-emerald-50/70 px-3 py-2 text-dil-green transition-transform hover:-translate-y-0.5"
+                      className="rounded-xl border border-emerald-200/80 bg-emerald-50/70 px-3 py-2 text-dil-green-ink transition-transform hover:-translate-y-0.5"
                     >
                       Travel &amp; Trip Planning
                     </Link>
@@ -205,7 +205,7 @@ export default function HomePage() {
                   <p className="whitespace-nowrap text-sm font-bold text-dil-navy">
                     1 Unified Agency
                   </p>
-                  <p className="mt-0.5 whitespace-nowrap text-[11px] font-semibold tracking-wider text-slate-400 uppercase">
+                  <p className="mt-0.5 whitespace-nowrap text-xs font-semibold tracking-wider text-slate-500 uppercase">
                     Endless Possibilities
                   </p>
                 </div>
@@ -234,10 +234,10 @@ export default function HomePage() {
       <section className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-12 sm:py-14 lg:py-16">
         <Reveal>
           <div className="max-w-2xl">
-            <p className="text-xs font-bold tracking-widest text-dil-saffron uppercase">
+            <p className="text-xs font-bold tracking-widest text-dil-saffron-ink uppercase">
               What We Do
             </p>
-            <h2 className="mt-2 text-3xl font-extrabold tracking-tight text-dil-navy sm:text-4xl">
+            <h2 className="mt-3 text-3xl font-extrabold tracking-tight text-dil-navy sm:text-4xl">
               Five Specialized Verticals. Zero Fragmentation.
             </h2>
             <p className="mt-4 text-base leading-relaxed text-slate-600">
@@ -266,7 +266,7 @@ export default function HomePage() {
                     <ServiceIcon name={service.icon} className="h-6 w-6" />
                   </div>
 
-                  <h3 className="mt-5 text-xl font-bold text-dil-navy transition-colors group-hover:text-dil-saffron">
+                  <h3 className="mt-5 text-xl font-bold text-dil-navy transition-colors group-hover:text-dil-saffron-ink">
                     {service.title}
                   </h3>
                   <p className="mt-2.5 text-sm leading-relaxed text-slate-600">
@@ -283,7 +283,7 @@ export default function HomePage() {
                   </ul>
                 </div>
 
-                <div className="mt-6 inline-flex items-center gap-1.5 text-sm font-semibold text-dil-navy group-hover:text-dil-saffron">
+                <div className="mt-6 inline-flex items-center gap-1.5 text-sm font-semibold text-dil-navy group-hover:text-dil-saffron-ink">
                   Explore {service.shortTitle}
                   <ArrowRightIcon className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" />
                 </div>
@@ -299,10 +299,10 @@ export default function HomePage() {
           <div className="grid items-center gap-12 lg:grid-cols-12">
             <div className="lg:col-span-5">
               <Reveal>
-                <p className="text-xs font-bold tracking-widest text-dil-green uppercase">
+                <p className="text-xs font-bold tracking-widest text-dil-saffron-ink uppercase">
                   Why Choose DIL
                 </p>
-                <h2 className="mt-2 text-3xl font-extrabold tracking-tight text-dil-navy sm:text-4xl">
+                <h2 className="mt-3 text-3xl font-extrabold tracking-tight text-dil-navy sm:text-4xl">
                   Built with Heart. Driven by Execution.
                 </h2>
                 <p className="mt-4 text-base leading-relaxed text-slate-600">
@@ -316,7 +316,7 @@ export default function HomePage() {
                 </p>
                 <Link
                   href="/about"
-                  className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-dil-navy transition-colors hover:text-dil-saffron"
+                  className="mt-4 inline-flex items-center gap-2 py-2 text-sm font-semibold text-dil-navy transition-colors hover:text-dil-saffron-ink"
                 >
                   Read Our Story
                   <ArrowRightIcon className="h-4 w-4" />
@@ -331,9 +331,9 @@ export default function HomePage() {
                     <div
                       className={`text-4xl font-extrabold tracking-tight sm:text-5xl ${
                         stat.accent === "saffron"
-                          ? "text-dil-saffron"
+                          ? "text-dil-saffron-ink"
                           : stat.accent === "green"
-                            ? "text-dil-green"
+                            ? "text-dil-green-ink"
                             : "text-dil-navy"
                       }`}
                     >
@@ -354,10 +354,10 @@ export default function HomePage() {
       <section className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-12 sm:py-14 lg:py-16">
         <Reveal>
           <div className="mx-auto max-w-2xl text-center">
-            <p className="text-xs font-bold tracking-widest text-dil-saffron uppercase">
+            <p className="text-xs font-bold tracking-widest text-dil-saffron-ink uppercase">
               Our Process
             </p>
-            <h2 className="mt-2 text-3xl font-extrabold tracking-tight text-dil-navy sm:text-4xl">
+            <h2 className="mt-3 text-3xl font-extrabold tracking-tight text-dil-navy sm:text-4xl">
               From Idea to Impact in Four Clear Steps
             </h2>
           </div>
@@ -387,10 +387,10 @@ export default function HomePage() {
         <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
           <Reveal>
             <div className="text-center">
-              <p className="text-xs font-bold tracking-widest text-dil-navy uppercase">
+              <p className="text-xs font-bold tracking-widest text-dil-saffron-ink uppercase">
                 Frequently Asked Questions
               </p>
-              <h2 className="mt-2 text-3xl font-extrabold tracking-tight text-dil-navy sm:text-4xl">
+              <h2 className="mt-3 text-3xl font-extrabold tracking-tight text-dil-navy sm:text-4xl">
                 Everything You Need to Know About DIL
               </h2>
             </div>
@@ -420,7 +420,7 @@ export default function HomePage() {
             <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
               <Link
                 href="/contact"
-                className="group inline-flex items-center gap-2 rounded-full bg-dil-saffron px-7 py-3.5 text-sm font-semibold text-white shadow-md transition-all duration-300 hover:-translate-y-0.5 hover:bg-orange-500"
+                className="group inline-flex items-center gap-2 rounded-full bg-dil-saffron-ink px-7 py-3.5 text-sm font-semibold text-white shadow-md transition-all duration-300 hover:-translate-y-0.5 hover:bg-orange-700"
               >
                 Start a Conversation
                 <ArrowRightIcon className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" />
