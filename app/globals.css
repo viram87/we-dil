@@ -139,6 +139,11 @@ body {
   animation: pulse-ring 3s cubic-bezier(0.24, 0, 0.38, 1) infinite;
 }
 
+/* Same pulse, half a cycle later — alternates with the saffron ring */
+.animate-pulse-ring-delayed {
+  animation: pulse-ring 3s cubic-bezier(0.24, 0, 0.38, 1) 1.5s infinite both;
+}
+
 @keyframes spin-slow {
   to {
     transform: rotate(360deg);
@@ -162,11 +167,13 @@ body {
   .animate-float-delayed,
   .animate-marquee,
   .animate-pulse-ring,
+  .animate-pulse-ring-delayed,
   .animate-spin-slow,
   .animate-spin-slower-reverse {
     animation: none !important;
   }
-  .animate-pulse-ring {
+  .animate-pulse-ring,
+  .animate-pulse-ring-delayed {
     opacity: 0;
   }
 }

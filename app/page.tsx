@@ -159,6 +159,10 @@ export default function HomePage() {
                   aria-hidden="true"
                   className="animate-pulse-ring absolute -inset-3 rounded-[2rem] border-2 border-dil-saffron/30"
                 />
+                <div
+                  aria-hidden="true"
+                  className="animate-pulse-ring-delayed absolute -inset-3 rounded-[2rem] border-2 border-dil-green/30"
+                />
                 <div className="relative rounded-[2rem] border border-slate-200/90 bg-white p-8 pb-10 shadow-2xl shadow-dil-navy/10">
                   <div className="tricolor-bar mb-6 h-1.5 w-24 rounded-full" />
                   <div className="animate-float-slow flex items-center justify-center overflow-hidden rounded-2xl bg-slate-50/90 p-4">
