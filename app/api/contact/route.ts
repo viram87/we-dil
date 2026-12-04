@@ -4,7 +4,13 @@ import { siteConfig } from "@/lib/site-config";
 // Contact form → email, sent server-side over SMTP.
 // Configure the SMTP_* and CONTACT_* variables in .env.local / Vercel.
 
-const LIMITS = { name: 120, email: 200, phone: 40, service: 120, message: 5000 };
+const LIMITS = {
+  name: 120,
+  email: 200,
+  phone: 40,
+  service: 120,
+  message: 5000,
+};
 
 type Payload = {
   name?: unknown;
@@ -45,14 +51,8 @@ function rateLimited(ip: string) {
 }
 
 export async function POST(request: Request) {
-  const {
-    SMTP_HOST,
-    SMTP_PORT,
-    SMTP_USER,
-    SMTP_PASS,
-    CONTACT_TO_EMAIL,
-    CONTACT_FROM_EMAIL,
-  } = process.env;
+  const { SMTP_HOST, SMTP_PORT, SMTP_USER, SMTP_PASS, CONTACT_FROM_EMAIL } =
+    process.env;
 
   if (!SMTP_HOST || !SMTP_USER || !SMTP_PASS) {
     console.error("[contact] SMTP is not configured (SMTP_HOST/USER/PASS).");
@@ -75,7 +75,10 @@ export async function POST(request: Request) {
   try {
     body = (await request.json()) as Payload;
   } catch {
-    return Response.json({ ok: false, error: "Invalid request." }, { status: 400 });
+    return Response.json(
+      { ok: false, error: "Invalid request." },
+      { status: 400 },
+    );
   }
 
   // Honeypot: bots fill the hidden field — pretend success, send nothing.
@@ -104,7 +107,7 @@ export async function POST(request: Request) {
     auth: { user: SMTP_USER, pass: SMTP_PASS },
   });
 
-  const to = CONTACT_TO_EMAIL || siteConfig.contact.email;
+  const to = "urvikpatel8888@gmail.com";
   const from = CONTACT_FROM_EMAIL || SMTP_USER;
   const rows: [string, string][] = [
     ["Name", name],
