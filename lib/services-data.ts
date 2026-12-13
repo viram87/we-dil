@@ -103,6 +103,80 @@ export const services: ServiceItem[] = [
     ],
   },
   {
+    slug: "photography-and-videography",
+    title: "Photography & Videography",
+    shortTitle: "Photo & Video Production",
+    tagline:
+      "Cinematic visuals that make your brand and moments impossible to ignore.",
+    summary:
+      "From weddings and personal celebrations to brand films, product shoots, aerial drone cinematography, and social-first videos — every moment captured beautifully.",
+    description:
+      "Visual storytelling sits at the heart of modern communication. Our in-house directors, cinematographers, photographers, and editors craft studio-grade imagery and 4K/6K films tailored for campaigns, websites, events, and destinations.",
+    icon: "camera",
+    accent: "navy",
+    highlights: [
+      "Brand Films, Ad Commercials & Documentaries",
+      "Product, Fashion & Architectural Photography",
+      "Weddings, Pre-Weddings & Personal Events",
+      "Aerial Drone Shoots & Color-Graded Post",
+    ],
+    deliverables: [
+      {
+        title: "Commercial & Brand Films",
+        detail:
+          "Script-to-screen ad films, founder stories, corporate profiles, and testimonial series.",
+      },
+      {
+        title: "Studio & Lifestyle Photography",
+        detail:
+          "E-commerce product catalogs, editorial lookbooks, food, real estate, and executive portraits.",
+      },
+      {
+        title: "Event & Live Coverage",
+        detail:
+          "Multi-cam shoots, same-day highlight edits, keynote recordings, and candid photography.",
+      },
+      {
+        title: "Post-Production & Motion Graphics",
+        detail:
+          "Editing, sound design, DI color grading, 2D/3D titles, and multi-aspect social cuts.",
+      },
+    ],
+    process: [
+      {
+        step: "01",
+        title: "Storyboard & Pre-Prod",
+        detail:
+          "Moodboards, shot lists, location scouting, casting, and gear prep.",
+      },
+      {
+        step: "02",
+        title: "Production Shoot",
+        detail:
+          "Cinema cameras, studio lighting, gimbal & licensed drone operation.",
+      },
+      {
+        step: "03",
+        title: "Edit & Master Delivery",
+        detail:
+          "Color-graded masters and ready-to-publish web & social formats.",
+      },
+    ],
+    idealFor: [
+      "E-Commerce & Consumer Brands",
+      "Real Estate & Hospitality",
+      "Event Organizers & Corporates",
+      "Creators & Travel Destinations",
+    ],
+    seoKeywords: [
+      "photography and videography India",
+      "commercial video production",
+      "product photography",
+      "event videography",
+      "corporate film makers",
+    ],
+  },
+  {
     slug: "web-and-software-development",
     title: "Web & IT Solutions",
     shortTitle: "Web & IT Solutions",
@@ -251,80 +325,6 @@ export const services: ServiceItem[] = [
     ],
   },
   {
-    slug: "photography-and-videography",
-    title: "Photography & Videography",
-    shortTitle: "Photo & Video Production",
-    tagline:
-      "Cinematic visuals that make your brand and moments impossible to ignore.",
-    summary:
-      "From weddings and personal celebrations to brand films, product shoots, aerial drone cinematography, and social-first videos — every moment captured beautifully.",
-    description:
-      "Visual storytelling sits at the heart of modern communication. Our in-house directors, cinematographers, photographers, and editors craft studio-grade imagery and 4K/6K films tailored for campaigns, websites, events, and destinations.",
-    icon: "camera",
-    accent: "navy",
-    highlights: [
-      "Brand Films, Ad Commercials & Documentaries",
-      "Product, Fashion & Architectural Photography",
-      "Weddings, Pre-Weddings & Personal Events",
-      "Aerial Drone Shoots & Color-Graded Post",
-    ],
-    deliverables: [
-      {
-        title: "Commercial & Brand Films",
-        detail:
-          "Script-to-screen ad films, founder stories, corporate profiles, and testimonial series.",
-      },
-      {
-        title: "Studio & Lifestyle Photography",
-        detail:
-          "E-commerce product catalogs, editorial lookbooks, food, real estate, and executive portraits.",
-      },
-      {
-        title: "Event & Live Coverage",
-        detail:
-          "Multi-cam shoots, same-day highlight edits, keynote recordings, and candid photography.",
-      },
-      {
-        title: "Post-Production & Motion Graphics",
-        detail:
-          "Editing, sound design, DI color grading, 2D/3D titles, and multi-aspect social cuts.",
-      },
-    ],
-    process: [
-      {
-        step: "01",
-        title: "Storyboard & Pre-Prod",
-        detail:
-          "Moodboards, shot lists, location scouting, casting, and gear prep.",
-      },
-      {
-        step: "02",
-        title: "Production Shoot",
-        detail:
-          "Cinema cameras, studio lighting, gimbal & licensed drone operation.",
-      },
-      {
-        step: "03",
-        title: "Edit & Master Delivery",
-        detail:
-          "Color-graded masters and ready-to-publish web & social formats.",
-      },
-    ],
-    idealFor: [
-      "E-Commerce & Consumer Brands",
-      "Real Estate & Hospitality",
-      "Event Organizers & Corporates",
-      "Creators & Travel Destinations",
-    ],
-    seoKeywords: [
-      "photography and videography India",
-      "commercial video production",
-      "product photography",
-      "event videography",
-      "corporate film makers",
-    ],
-  },
-  {
     slug: "travel-and-tourism",
     title: "Travel & Tourism",
     shortTitle: "Travel & Trip Planning",
@@ -438,7 +438,7 @@ export const faqs = [
   {
     question: "What does DIL stand for, and what services do you offer?",
     answer:
-      "We are DIL (Digital India Line) — a multidisciplinary Indian company uniting five core verticals: Digital Marketing & Branding, Web & IT Solutions, Event Management, Photography & Videography, and Travel & Tourism (including custom Trip Planning).",
+      "We are DIL (Digital India Line) — a multidisciplinary Indian company uniting five core verticals: Digital Marketing & Branding, Photography & Videography, Web & IT Solutions, Event Management, and Travel & Tourism (including custom Trip Planning).",
   },
   {
     question:

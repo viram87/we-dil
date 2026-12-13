@@ -9,7 +9,7 @@ import { absoluteUrl, siteConfig } from "@/lib/site-config";
 
 export const metadata: Metadata = {
   title: "About Us",
-  description: `Learn about ${siteConfig.pronunciation} — our story, values, and how we unite Digital Marketing, Web & IT Solutions, Event Management, Photography & Videography, and Travel & Tourism.`,
+  description: `Learn about ${siteConfig.pronunciation} — our story, values, and how we unite Digital Marketing, Photography & Videography, Web & IT Solutions, Event Management, and Travel & Tourism.`,
   alternates: {
     canonical: absoluteUrl("/about/"),
   },

@@ -22,10 +22,10 @@ export const metadata: Metadata = {
 
 const marqueeItems = [
   "Digital Marketing & Branding",
+  "Photography & Videography",
   "Web & IT Solutions",
   "Full-Stack IT Services",
   "Event Management",
-  "Photography & Videography",
   "Travel & Tourism",
   "Bespoke Trip Planning",
   "We are DIL (Digital India Line)",
@@ -102,11 +102,15 @@ export default function HomePage() {
                 </strong>{" "}
                 and{" "}
                 <strong className="font-semibold text-dil-navy">
-                  Web &amp; IT Solutions
+                  Visual Production
                 </strong>{" "}
-                to unforgettable{" "}
+                to{" "}
                 <strong className="font-semibold text-dil-navy">
-                  Events, Visual Production, and Custom Trip Planning
+                  Web &amp; IT Solutions
+                </strong>
+                , unforgettable{" "}
+                <strong className="font-semibold text-dil-navy">
+                  Events, and Custom Trip Planning
                 </strong>
                 <br />
                 DIL is your single, dependable partner built in India for the

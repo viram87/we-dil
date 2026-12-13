@@ -14,7 +14,7 @@ import { absoluteUrl, siteConfig } from "@/lib/site-config";
 
 export const metadata: Metadata = {
   title: "Contact Us",
-  description: `Get in touch with ${siteConfig.pronunciation} for Digital Marketing, Web & IT Solutions, Event Management, Photography & Videography, or Travel & Trip Planning.`,
+  description: `Get in touch with ${siteConfig.pronunciation} for Digital Marketing, Photography & Videography, Web & IT Solutions, Event Management, or Travel & Trip Planning.`,
   alternates: {
     canonical: absoluteUrl("/contact/"),
   },

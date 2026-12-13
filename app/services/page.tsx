@@ -12,7 +12,7 @@ import { absoluteUrl, siteConfig } from "@/lib/site-config";
 
 export const metadata: Metadata = {
   title: "Our Services",
-  description: `Explore all 5 core verticals of ${siteConfig.pronunciation}: Digital Marketing & Branding, Web & IT Solutions, Event Management, Photography & Videography, and Travel & Tourism with Trip Planning.`,
+  description: `Explore all 5 core verticals of ${siteConfig.pronunciation}: Digital Marketing & Branding, Photography & Videography, Web & IT Solutions, Event Management, and Travel & Tourism with Trip Planning.`,
   alternates: {
     canonical: absoluteUrl("/services/"),
   },

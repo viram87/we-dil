@@ -13,19 +13,19 @@ export const siteConfig = {
   basePath,
   description:
     process.env.NEXT_PUBLIC_SITE_DESCRIPTION?.trim() ||
-    "We are DIL (Digital India Line) — a multidisciplinary Indian agency delivering Digital Marketing & Branding, Web & IT Solutions, Event Management, Photography & Videography, and Travel & Tourism with bespoke Trip Planning.",
+    "We are DIL (Digital India Line) — a multidisciplinary Indian agency delivering Digital Marketing & Branding, Photography & Videography, Web & IT Solutions, Event Management, and Travel & Tourism with bespoke Trip Planning.",
   keywords: [
     "DIL",
     "Digital India Line",
     "We are DIL",
     "Digital Marketing India",
     "Branding Agency",
+    "Photography and Videography",
     "Web Development",
     "Software Development",
     "Web and IT Solutions",
     "IT Services India",
     "Event Management",
-    "Photography and Videography",
     "Travel and Tourism",
     "Trip Planning India",
   ],
