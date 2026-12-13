@@ -33,7 +33,7 @@ export function Navbar() {
   return (
     <header className="sticky top-0 z-50 w-full border-b border-slate-200/80 bg-white/85 backdrop-blur-md">
       <div className="tricolor-bar h-1 w-full" />
-      <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-3 sm:px-6 lg:px-8">
+      <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-2 sm:px-6 sm:py-3 lg:px-8">
         <Link
           href="/"
           className="group flex items-center gap-3 focus:outline-none"
@@ -116,7 +116,7 @@ export function Navbar() {
         <button
           type="button"
           onClick={() => (mobileOpen ? closeMobile() : setMobileOpen(true))}
-          className="inline-flex h-11 w-11 items-center justify-center rounded-xl text-slate-700 transition-colors hover:bg-slate-100 md:hidden"
+          className="-mr-2.5 inline-flex h-11 w-11 items-center justify-center rounded-xl text-slate-700 transition-colors hover:bg-slate-100 md:hidden"
           aria-expanded={mobileOpen}
           aria-label={mobileOpen ? "Close navigation menu" : "Open navigation menu"}
         >

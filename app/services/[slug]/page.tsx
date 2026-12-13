@@ -115,7 +115,7 @@ export default async function ServiceDetailPage({
       <JsonLd data={[serviceJsonLd, breadcrumbJsonLd]} />
 
       {/* Service Hero */}
-      <section className="bg-gradient-to-b from-slate-50 to-white py-12 sm:py-14 lg:py-16">
+      <section className="bg-gradient-to-b from-slate-50 to-white pt-5 pb-10 sm:py-14 lg:py-16">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <nav
             aria-label="Breadcrumb"
@@ -132,7 +132,7 @@ export default async function ServiceDetailPage({
             <span className="font-semibold text-dil-navy">{service.title}</span>
           </nav>
 
-          <div className="grid items-start gap-10 lg:grid-cols-12">
+          <div className="grid items-start gap-8 sm:gap-10 lg:grid-cols-12">
             <div className="lg:col-span-7">
               <Reveal>
                 <div className="inline-flex h-14 w-14 items-center justify-center rounded-2xl bg-dil-navy text-white shadow-md">
@@ -147,17 +147,23 @@ export default async function ServiceDetailPage({
                 <p className="mt-5 text-base leading-relaxed text-slate-600">
                   {service.description}
                 </p>
-                <div className="mt-8 flex flex-wrap gap-4">
+                <div className="mt-6 flex flex-col gap-3 sm:mt-8 sm:flex-row sm:flex-wrap sm:gap-4">
                   <Link
                     href="/contact"
-                    className="group inline-flex items-center gap-2 rounded-full bg-dil-navy px-7 py-3.5 text-sm font-semibold text-white shadow-sm transition-all hover:-translate-y-0.5 hover:bg-dil-saffron-ink"
+                    className="group inline-flex items-center justify-center gap-2 rounded-full bg-dil-navy px-7 py-3.5 text-sm font-semibold text-white shadow-sm transition-all hover:-translate-y-0.5 hover:bg-dil-saffron-ink"
                   >
-                    Discuss Your {service.shortTitle} Needs
+                    <span>
+                      Discuss Your{" "}
+                      <span className="hidden sm:inline">
+                        {service.shortTitle}{" "}
+                      </span>
+                      Needs
+                    </span>
                     <ArrowRightIcon className="h-4 w-4 transition-transform group-hover:translate-x-1" />
                   </Link>
                   <Link
                     href="/services"
-                    className="inline-flex items-center rounded-full border border-slate-300 bg-white px-6 py-3.5 text-sm font-semibold text-dil-navy transition-colors hover:bg-slate-50"
+                    className="inline-flex items-center justify-center rounded-full border border-slate-300 bg-white px-6 py-3.5 text-sm font-semibold text-dil-navy transition-colors hover:bg-slate-50"
                   >
                     All Services
                   </Link>
@@ -167,7 +173,7 @@ export default async function ServiceDetailPage({
 
             <div className="lg:col-span-5">
               <Reveal delayMs={120}>
-                <div className="rounded-3xl border border-slate-200 bg-white p-7 shadow-lg">
+                <div className="rounded-3xl border border-slate-200 bg-white p-5 sm:p-7 shadow-lg">
                   <div className="tricolor-bar mb-5 h-1 w-20 rounded-full" />
                   <h2 className="text-sm font-bold tracking-wider text-slate-500 uppercase">
                     Ideal For
@@ -199,16 +205,16 @@ export default async function ServiceDetailPage({
       </section>
 
       {/* Deliverables Grid */}
-      <section className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-12 sm:py-14 lg:py-16">
+      <section className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 pt-0 pb-10 sm:py-14 lg:py-16">
         <Reveal>
           <h2 className="text-3xl font-extrabold tracking-tight text-dil-navy sm:text-4xl">
             What&apos;s Included
           </h2>
         </Reveal>
-        <div className="mt-10 lg:mt-12 grid gap-6 sm:grid-cols-2">
+        <div className="mt-7 sm:mt-10 lg:mt-12 grid gap-4 sm:grid-cols-2 sm:gap-6">
           {service.deliverables.map((item, idx) => (
             <Reveal key={item.title} delayMs={idx * 70}>
-              <div className="h-full rounded-3xl border border-slate-200 bg-white p-7 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-dil-navy/30 hover:shadow-md">
+              <div className="h-full rounded-3xl border border-slate-200 bg-white p-5 sm:p-7 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-dil-navy/30 hover:shadow-md">
                 <h3 className="text-lg font-bold text-dil-navy">
                   {item.title}
                 </h3>
@@ -222,17 +228,17 @@ export default async function ServiceDetailPage({
       </section>
 
       {/* Execution Process */}
-      <section className="py-12 sm:py-14 lg:py-16">
+      <section className="pt-0 pb-10 sm:py-14 lg:py-16">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <Reveal>
             <h2 className="text-3xl font-extrabold tracking-tight text-dil-navy sm:text-4xl">
               How We Deliver {service.shortTitle}
             </h2>
           </Reveal>
-          <div className="mt-10 lg:mt-12 grid gap-6 md:grid-cols-3">
+          <div className="mt-7 sm:mt-10 lg:mt-12 grid gap-4 sm:gap-6 md:grid-cols-3">
             {service.process.map((step, idx) => (
               <Reveal key={step.step} delayMs={idx * 80}>
-                <div className="h-full rounded-3xl border border-slate-200 bg-white p-7 shadow-sm">
+                <div className="h-full rounded-3xl border border-slate-200 bg-white p-5 sm:p-7 shadow-sm">
                   <span className="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-dil-saffron-ink font-mono text-sm font-bold text-white">
                     {step.step}
                   </span>
@@ -250,12 +256,12 @@ export default async function ServiceDetailPage({
       </section>
 
       {/* Other Services */}
-      <section className="bg-slate-50 py-12 sm:py-14 lg:py-16">
+      <section className="bg-slate-50 py-10 sm:py-14 lg:py-16">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <h2 className="text-3xl font-extrabold tracking-tight text-dil-navy sm:text-4xl">
             Explore Other DIL Verticals
           </h2>
-          <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:mt-12 lg:grid-cols-4">
+          <div className="mt-7 grid gap-4 sm:mt-10 sm:grid-cols-2 lg:mt-12 lg:grid-cols-4">
             {otherServices.map((other) => (
               <Link
                 key={other.slug}

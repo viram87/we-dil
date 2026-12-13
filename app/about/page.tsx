@@ -50,9 +50,9 @@ export default function AboutPage() {
     <>
       <JsonLd data={aboutJsonLd} />
 
-      <section className="overflow-x-clip bg-gradient-to-b from-slate-50 to-white py-12 sm:py-14 lg:py-16">
+      <section className="overflow-x-clip bg-gradient-to-b from-slate-50 to-white pt-5 pb-10 sm:py-14 lg:py-16">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="grid items-center gap-12 lg:grid-cols-12">
+          <div className="grid items-center gap-8 sm:gap-12 lg:grid-cols-12">
             <div className="lg:col-span-7">
               <Reveal>
                 <p className="text-xs font-bold tracking-widest text-dil-saffron-ink uppercase">
@@ -75,17 +75,17 @@ export default function AboutPage() {
                   explore new destinations through innovative, reliable, and
                   customer-focused solutions.
                 </p>
-                <div className="mt-8 flex flex-wrap gap-4">
+                <div className="mt-6 flex flex-col gap-3 sm:mt-8 sm:flex-row sm:flex-wrap sm:gap-4">
                   <Link
                     href="/services"
-                    className="group inline-flex items-center gap-2 rounded-full bg-dil-navy px-7 py-3.5 text-sm font-semibold text-white transition-all hover:bg-dil-saffron-ink"
+                    className="group inline-flex items-center justify-center gap-2 rounded-full bg-dil-navy px-7 py-3.5 text-sm font-semibold text-white transition-all hover:bg-dil-saffron-ink"
                   >
                     Explore Our Services
                     <ArrowRightIcon className="h-4 w-4 transition-transform group-hover:translate-x-1" />
                   </Link>
                   <Link
                     href="/contact"
-                    className="inline-flex items-center rounded-full border border-slate-300 bg-white px-7 py-3.5 text-sm font-semibold text-dil-navy transition-colors hover:bg-slate-50"
+                    className="inline-flex items-center justify-center rounded-full border border-slate-300 bg-white px-7 py-3.5 text-sm font-semibold text-dil-navy transition-colors hover:bg-slate-50"
                   >
                     Work With Us
                   </Link>
@@ -95,7 +95,7 @@ export default function AboutPage() {
 
             <div className="lg:col-span-5">
               <Reveal delayMs={120}>
-                <div className="relative mx-auto aspect-square w-full max-w-xs sm:max-w-sm">
+                <div className="relative mx-auto aspect-square w-full max-w-[260px] sm:max-w-sm">
                   {/* Rotating tricolor glow */}
                   <div
                     aria-hidden
@@ -140,16 +140,16 @@ export default function AboutPage() {
       </section>
 
       {/* Values */}
-      <section className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-12 sm:py-14 lg:py-16">
+      <section className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 pt-0 pb-10 sm:py-14 lg:py-16">
         <Reveal>
           <h2 className="text-3xl font-extrabold tracking-tight text-dil-navy sm:text-4xl">
             Our Guiding Principles
           </h2>
         </Reveal>
-        <div className="mt-10 lg:mt-12 grid gap-6 md:grid-cols-3">
+        <div className="mt-7 sm:mt-10 lg:mt-12 grid gap-4 sm:gap-6 md:grid-cols-3">
           {values.map((val, idx) => (
             <Reveal key={val.title} delayMs={idx * 80}>
-              <div className="h-full rounded-3xl border border-slate-200 bg-white p-7 shadow-sm">
+              <div className="h-full rounded-3xl border border-slate-200 bg-white p-5 shadow-sm sm:p-7">
                 <div className="tricolor-bar mb-4 h-1 w-14 rounded-full" />
                 <h3 className="text-lg font-bold text-dil-navy">{val.title}</h3>
                 <p className="mt-2 text-sm leading-relaxed text-slate-600">
@@ -162,8 +162,8 @@ export default function AboutPage() {
       </section>
 
       {/* Stats + Verticals Summary */}
-      <section className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-12 sm:py-14 lg:py-16">
-        <div className="grid items-center gap-10 lg:grid-cols-12 lg:gap-16">
+      <section className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 pt-0 pb-10 sm:py-14 lg:py-16">
+        <div className="grid items-center gap-7 sm:gap-10 lg:grid-cols-12 lg:gap-16">
           <Reveal className="lg:col-span-5">
             <p className="text-xs font-bold tracking-widest text-dil-saffron-ink uppercase">
               By the Numbers
@@ -180,7 +180,7 @@ export default function AboutPage() {
           <div className="grid grid-cols-2 gap-4 sm:gap-5 lg:col-span-7">
             {stats.map((stat, idx) => (
               <Reveal key={stat.label} delayMs={idx * 70} className="h-full">
-                <div className="h-full rounded-3xl border border-slate-200 bg-white p-6 shadow-sm sm:p-7">
+                <div className="h-full rounded-3xl border border-slate-200 bg-white p-5 shadow-sm sm:p-7">
                   <div
                     aria-hidden
                     className="tricolor-bar mb-5 h-1 w-10 rounded-full"
@@ -199,9 +199,9 @@ export default function AboutPage() {
       </section>
 
       {/* Divisions */}
-      <section className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-12 sm:py-14 lg:py-16">
+      <section className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 pt-0 pb-10 sm:py-14 lg:py-16">
         <Reveal delayMs={120}>
-          <div className="relative overflow-clip rounded-[2rem] border border-slate-200/80 bg-gradient-to-b from-white to-slate-50/80 p-6 shadow-[0_20px_50px_-20px_rgba(8,36,91,0.15)] sm:p-10 lg:p-12">
+          <div className="relative overflow-clip rounded-[2rem] border border-slate-200/80 bg-gradient-to-b from-white to-slate-50/80 px-4 py-6 shadow-[0_20px_50px_-20px_rgba(8,36,91,0.15)] sm:p-10 lg:p-12">
             <div
               aria-hidden
               className="pointer-events-none absolute -left-24 -top-24 h-64 w-64 rounded-full bg-dil-saffron/10 blur-3xl"
@@ -225,7 +225,7 @@ export default function AboutPage() {
               </p>
             </div>
 
-            <div className="relative mt-10 grid gap-5 sm:grid-cols-2 lg:mt-12 lg:grid-cols-6 xl:grid-cols-5">
+            <div className="relative mt-7 grid gap-4 sm:mt-10 sm:grid-cols-2 sm:gap-5 lg:mt-12 lg:grid-cols-6 xl:grid-cols-5">
               {services.map((s, idx) => {
                 const accent = {
                   saffron: {

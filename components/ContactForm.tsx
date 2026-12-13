@@ -58,7 +58,7 @@ export function ContactForm() {
     return (
       <div
         role="status"
-        className="rounded-3xl border border-dil-green/30 bg-emerald-50/70 p-8 text-center"
+        className="rounded-3xl border border-dil-green/30 bg-emerald-50/70 p-5 text-center sm:p-8"
       >
         <div className="mx-auto mb-4 flex h-14 w-14 items-center justify-center rounded-full bg-dil-green/15 text-dil-green">
           <CheckCircleIcon className="h-8 w-8" />
@@ -105,7 +105,7 @@ export function ContactForm() {
   }
 
   return (
-    <form onSubmit={handleSubmit} className="space-y-5">
+    <form onSubmit={handleSubmit} className="space-y-4 sm:space-y-5">
       {/* Spam trap — hidden from people, bots fill it in */}
       <input
         type="checkbox"
@@ -115,7 +115,7 @@ export function ContactForm() {
         aria-hidden="true"
         className="hidden"
       />
-      <div className="grid gap-5 sm:grid-cols-2">
+      <div className="grid gap-4 sm:grid-cols-2 sm:gap-5">
         <div>
           <label
             htmlFor="contact-name"
@@ -130,7 +130,7 @@ export function ContactForm() {
             value={name}
             onChange={(e) => setName(e.target.value)}
             placeholder="Aarav Sharma"
-            className="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-sm text-slate-900 outline-none transition focus:border-dil-navy focus:ring-2 focus:ring-dil-navy/15"
+            className="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-base text-slate-900 sm:text-sm outline-none transition focus:border-dil-navy focus:ring-2 focus:ring-dil-navy/15"
           />
         </div>
         <div>
@@ -147,12 +147,12 @@ export function ContactForm() {
             value={email}
             onChange={(e) => setEmail(e.target.value)}
             placeholder="aarav@company.in"
-            className="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-sm text-slate-900 outline-none transition focus:border-dil-navy focus:ring-2 focus:ring-dil-navy/15"
+            className="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-base text-slate-900 sm:text-sm outline-none transition focus:border-dil-navy focus:ring-2 focus:ring-dil-navy/15"
           />
         </div>
       </div>
 
-      <div className="grid gap-5 sm:grid-cols-2">
+      <div className="grid gap-4 sm:grid-cols-2 sm:gap-5">
         <div>
           <label
             htmlFor="contact-phone"
@@ -166,7 +166,7 @@ export function ContactForm() {
             value={phone}
             onChange={(e) => setPhone(e.target.value)}
             placeholder="+91 98765 43210"
-            className="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-sm text-slate-900 outline-none transition focus:border-dil-navy focus:ring-2 focus:ring-dil-navy/15"
+            className="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-base text-slate-900 sm:text-sm outline-none transition focus:border-dil-navy focus:ring-2 focus:ring-dil-navy/15"
           />
         </div>
         <div>
@@ -181,7 +181,7 @@ export function ContactForm() {
               id="contact-service"
               value={service}
               onChange={(e) => setService(e.target.value)}
-              className="w-full cursor-pointer appearance-none rounded-xl border border-slate-300 bg-white py-3 pl-4 pr-11 text-sm text-slate-900 outline-none transition focus:border-dil-navy focus:ring-2 focus:ring-dil-navy/15"
+              className="w-full cursor-pointer appearance-none rounded-xl border border-slate-300 bg-white py-3 pl-4 pr-11 text-base text-slate-900 sm:text-sm outline-none transition focus:border-dil-navy focus:ring-2 focus:ring-dil-navy/15"
             >
               {services.map((s) => (
                 <option key={s.slug} value={s.title}>
@@ -212,7 +212,7 @@ export function ContactForm() {
           value={message}
           onChange={(e) => setMessage(e.target.value)}
           placeholder="Share your goals, timeline, destination, or requirements..."
-          className="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-sm text-slate-900 outline-none transition focus:border-dil-navy focus:ring-2 focus:ring-dil-navy/15"
+          className="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-base text-slate-900 sm:text-sm outline-none transition focus:border-dil-navy focus:ring-2 focus:ring-dil-navy/15"
         />
       </div>
 

@@ -35,7 +35,7 @@ export default function ServicesPage() {
     <>
       <JsonLd data={itemListJsonLd} />
 
-      <section className="bg-gradient-to-b from-slate-50 to-white py-12 sm:py-14 lg:py-16">
+      <section className="bg-gradient-to-b from-slate-50 to-white pt-5 pb-10 sm:py-14 lg:py-16">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <Reveal>
             <div className="max-w-3xl">
@@ -54,10 +54,10 @@ export default function ServicesPage() {
             </div>
           </Reveal>
 
-          <div className="mt-10 lg:mt-12 space-y-8">
+          <div className="mt-7 space-y-4 sm:mt-10 sm:space-y-8 lg:mt-12">
             {services.map((service, idx) => (
               <Reveal key={service.slug} delayMs={idx * 70}>
-                <article className="group grid gap-8 rounded-3xl border border-slate-200 bg-white p-7 shadow-sm transition-all duration-300 hover:border-dil-navy/35 hover:shadow-xl sm:p-10 lg:grid-cols-12">
+                <article className="group grid gap-5 rounded-3xl border border-slate-200 bg-white p-5 sm:gap-8 shadow-sm transition-all duration-300 hover:border-dil-navy/35 hover:shadow-xl sm:p-10 lg:grid-cols-12">
                   <div className="lg:col-span-7">
                     <div className="flex items-center gap-3">
                       <span className="inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-dil-navy/10 text-dil-navy transition-colors group-hover:bg-dil-navy group-hover:text-white">
@@ -78,24 +78,24 @@ export default function ServicesPage() {
                       {service.description}
                     </p>
 
-                    <div className="mt-6 flex flex-wrap gap-3">
+                    <div className="mt-5 flex flex-col gap-3 sm:mt-6 sm:flex-row sm:flex-wrap">
                       <Link
                         href={`/services/${service.slug}`}
-                        className="inline-flex items-center gap-2 rounded-full bg-dil-navy px-6 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-dil-saffron-ink"
+                        className="inline-flex items-center justify-center gap-2 rounded-full bg-dil-navy px-6 py-3 sm:py-2.5 text-sm font-semibold text-white transition-colors hover:bg-dil-saffron-ink"
                       >
                         Explore {service.shortTitle}
                         <ArrowRightIcon className="h-4 w-4" />
                       </Link>
                       <Link
                         href="/contact"
-                        className="inline-flex items-center gap-2 rounded-full border border-slate-300 px-6 py-2.5 text-sm font-semibold text-dil-navy transition-colors hover:bg-slate-50"
+                        className="inline-flex items-center justify-center gap-2 rounded-full border border-slate-300 px-6 py-3 sm:py-2.5 text-sm font-semibold text-dil-navy transition-colors hover:bg-slate-50"
                       >
                         Request Quote
                       </Link>
                     </div>
                   </div>
 
-                  <div className="rounded-2xl bg-slate-50 p-6 lg:col-span-5">
+                  <div className="rounded-2xl bg-slate-50 p-4 sm:p-6 lg:col-span-5">
                     <h3 className="text-xs font-bold tracking-wider text-slate-500 uppercase">
                       Key Capabilities
                     </h3>

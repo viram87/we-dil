@@ -62,7 +62,7 @@ export default function HomePage() {
       <JsonLd data={faqJsonLd} />
 
       {/* Hero Section */}
-      <section className="relative overflow-hidden bg-gradient-to-b from-slate-50 via-white to-white py-12 sm:py-14 lg:py-16">
+      <section className="relative overflow-hidden bg-gradient-to-b from-slate-50 via-white to-white pt-5 pb-10 sm:py-14 lg:py-16">
         {/* Subtle ambient background glows */}
         <div
           aria-hidden="true"
@@ -77,7 +77,7 @@ export default function HomePage() {
           className="pointer-events-none absolute left-1/2 top-0 h-80 w-80 -translate-x-1/2 rounded-full bg-dil-navy/5 blur-3xl"
         />
 
-        <div className="relative mx-auto grid max-w-7xl items-center gap-12 px-4 sm:px-6 lg:grid-cols-12 lg:px-8">
+        <div className="relative mx-auto grid max-w-7xl items-center gap-8 px-4 sm:gap-12 sm:px-6 lg:grid-cols-12 lg:px-8">
           <div className="lg:col-span-7">
             <Reveal delayMs={0}>
               <div className="inline-flex items-center gap-2.5 rounded-full border border-slate-200 bg-white px-4 py-1.5 text-xs font-semibold tracking-wide text-dil-navy shadow-sm sm:text-sm">
@@ -86,7 +86,7 @@ export default function HomePage() {
             </Reveal>
 
             <Reveal delayMs={80}>
-              <h1 className="mt-6 text-4xl font-extrabold tracking-tight text-dil-navy sm:text-5xl lg:text-6xl lg:leading-[1.08]">
+              <h1 className="mt-5 sm:mt-6 text-4xl font-extrabold tracking-tight text-dil-navy sm:text-5xl lg:text-6xl lg:leading-[1.08]">
                 Where Digital Craft Meets{" "}
                 <span className="tricolor-gradient-text">
                   Real&#8209;World Experiences
@@ -95,7 +95,7 @@ export default function HomePage() {
             </Reveal>
 
             <Reveal delayMs={160}>
-              <p className="mt-6 max-w-2xl text-base leading-relaxed text-slate-600 sm:text-lg">
+              <p className="mt-4 max-w-2xl sm:mt-6 text-base leading-relaxed text-slate-600 sm:text-lg">
                 From high-converting{" "}
                 <strong className="font-semibold text-dil-navy">
                   Digital Marketing
@@ -115,17 +115,17 @@ export default function HomePage() {
             </Reveal>
 
             <Reveal delayMs={240}>
-              <div className="mt-8 flex flex-wrap items-center gap-4">
+              <div className="mt-6 flex flex-col gap-3 sm:mt-8 sm:flex-row sm:flex-wrap sm:items-center sm:gap-4">
                 <Link
                   href="/services"
-                  className="group inline-flex items-center gap-2 rounded-full bg-dil-navy px-7 py-3.5 text-sm font-semibold text-white shadow-md transition-all duration-300 hover:-translate-y-0.5 hover:bg-dil-saffron-ink hover:shadow-lg"
+                  className="group inline-flex items-center justify-center gap-2 rounded-full bg-dil-navy px-7 py-3.5 text-sm font-semibold text-white shadow-md transition-all duration-300 hover:-translate-y-0.5 hover:bg-dil-saffron-ink hover:shadow-lg"
                 >
                   Explore Our Services
                   <ArrowRightIcon className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" />
                 </Link>
                 <Link
                   href="/contact"
-                  className="inline-flex items-center gap-2 rounded-full border border-slate-300 bg-white px-7 py-3.5 text-sm font-semibold text-dil-navy transition-all duration-300 hover:-translate-y-0.5 hover:border-dil-navy hover:bg-slate-50"
+                  className="inline-flex items-center justify-center gap-2 rounded-full border border-slate-300 bg-white px-7 py-3.5 text-sm font-semibold text-dil-navy transition-all duration-300 hover:-translate-y-0.5 hover:border-dil-navy hover:bg-slate-50"
                 >
                   Book a Consultation
                 </Link>
@@ -133,7 +133,7 @@ export default function HomePage() {
             </Reveal>
 
             <Reveal delayMs={320}>
-              <div className="mt-10 flex flex-wrap items-center gap-x-6 gap-y-2 text-xs font-medium text-slate-500 sm:text-sm">
+              <div className="mt-6 flex flex-col gap-2.5 sm:mt-10 sm:flex-row sm:flex-wrap sm:items-center sm:gap-x-6 sm:gap-y-2 text-xs font-medium text-slate-500 sm:text-sm">
                 <span className="inline-flex items-center gap-1.5">
                   <CheckCircleIcon className="h-4 w-4 text-dil-green" />
                   Pan-India Execution
@@ -163,8 +163,8 @@ export default function HomePage() {
                   aria-hidden="true"
                   className="animate-pulse-ring-delayed absolute -inset-3 rounded-[2rem] border-2 border-dil-green/30"
                 />
-                <div className="relative rounded-[2rem] border border-slate-200/90 bg-white p-8 pb-10 shadow-2xl shadow-dil-navy/10">
-                  <div className="tricolor-bar mb-6 h-1.5 w-24 rounded-full" />
+                <div className="relative rounded-[2rem] border border-slate-200/90 bg-white p-5 shadow-2xl sm:p-8 sm:pb-10 shadow-dil-navy/10">
+                  <div className="tricolor-bar mb-5 h-1.5 sm:mb-6 w-24 rounded-full" />
                   <div className="animate-float-slow flex items-center justify-center overflow-hidden rounded-2xl bg-slate-50/90 p-4">
                     <Image
                       src={siteConfig.logos.transparent}
@@ -176,28 +176,28 @@ export default function HomePage() {
                     />
                   </div>
 
-                  <div className="mt-6 grid grid-cols-2 gap-2.5 text-xs font-semibold">
+                  <div className="mt-5 grid grid-cols-2 gap-2.5 text-xs sm:mt-6 font-semibold">
                     <Link
                       href="/services/digital-marketing-and-branding"
-                      className="rounded-xl border border-orange-200/80 bg-orange-50/70 px-3 py-2 text-dil-saffron-ink transition-transform hover:-translate-y-0.5"
+                      className="rounded-xl border border-orange-200/80 bg-orange-50/70 flex items-center justify-center px-2 py-2 text-center text-balance sm:block sm:px-3 sm:text-left text-dil-saffron-ink transition-transform hover:-translate-y-0.5"
                     >
                       Marketing &amp; Branding
                     </Link>
                     <Link
                       href="/services/web-and-software-development"
-                      className="rounded-xl border border-blue-200/80 bg-blue-50/70 px-3 py-2 text-dil-navy transition-transform hover:-translate-y-0.5"
+                      className="rounded-xl border border-blue-200/80 bg-blue-50/70 flex items-center justify-center px-2 py-2 text-center text-balance sm:block sm:px-3 sm:text-left text-dil-navy transition-transform hover:-translate-y-0.5"
                     >
                       Web &amp; IT Solutions
                     </Link>
                     <Link
                       href="/services/event-management"
-                      className="rounded-xl border border-slate-200 bg-slate-50 px-3 py-2 text-slate-700 transition-transform hover:-translate-y-0.5"
+                      className="rounded-xl border border-slate-200 bg-slate-50 flex items-center justify-center px-2 py-2 text-center text-balance sm:block sm:px-3 sm:text-left text-slate-700 transition-transform hover:-translate-y-0.5"
                     >
                       Event Management
                     </Link>
                     <Link
                       href="/services/travel-and-tourism"
-                      className="rounded-xl border border-emerald-200/80 bg-emerald-50/70 px-3 py-2 text-dil-green-ink transition-transform hover:-translate-y-0.5"
+                      className="rounded-xl border border-emerald-200/80 bg-emerald-50/70 flex items-center justify-center px-2 py-2 text-center text-balance sm:block sm:px-3 sm:text-left text-dil-green-ink transition-transform hover:-translate-y-0.5"
                     >
                       Travel &amp; Trip Planning
                     </Link>
@@ -235,7 +235,7 @@ export default function HomePage() {
       </div>
 
       {/* 5 Core Services Section */}
-      <section className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-12 sm:py-14 lg:py-16">
+      <section className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-10 sm:py-14 lg:py-16">
         <Reveal>
           <div className="max-w-2xl">
             <p className="text-xs font-bold tracking-widest text-dil-saffron-ink uppercase">
@@ -252,7 +252,7 @@ export default function HomePage() {
           </div>
         </Reveal>
 
-        <div className="mt-10 lg:mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-7 sm:mt-10 lg:mt-12 grid gap-4 sm:gap-6 md:grid-cols-2 lg:grid-cols-3">
           {services.map((service, index) => (
             <Reveal
               key={service.slug}
@@ -261,7 +261,7 @@ export default function HomePage() {
             >
               <Link
                 href={`/services/${service.slug}`}
-                className={`group flex h-full flex-col justify-between rounded-3xl border border-slate-200 bg-white p-7 shadow-sm transition-all duration-300 hover:-translate-y-1.5 hover:shadow-xl ${accentBorderHoverMap[service.accent]}`}
+                className={`group flex h-full flex-col justify-between rounded-3xl border border-slate-200 bg-white p-5 sm:p-7 shadow-sm transition-all duration-300 hover:-translate-y-1.5 hover:shadow-xl ${accentBorderHoverMap[service.accent]}`}
               >
                 <div>
                   <div
@@ -298,9 +298,9 @@ export default function HomePage() {
       </section>
 
       {/* Impact Stats & Why DIL */}
-      <section className="bg-slate-50 py-12 sm:py-14 lg:py-16">
+      <section className="bg-slate-50 py-10 sm:py-14 lg:py-16">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="grid items-center gap-12 lg:grid-cols-12">
+          <div className="grid items-center gap-8 sm:gap-12 lg:grid-cols-12">
             <div className="lg:col-span-5">
               <Reveal>
                 <p className="text-xs font-bold tracking-widest text-dil-saffron-ink uppercase">
@@ -328,10 +328,10 @@ export default function HomePage() {
               </Reveal>
             </div>
 
-            <div className="grid gap-4 sm:grid-cols-2 lg:col-span-7">
+            <div className="grid grid-cols-2 gap-4 lg:col-span-7">
               {stats.map((stat, idx) => (
                 <Reveal key={stat.label} delayMs={idx * 80}>
-                  <div className="rounded-3xl border border-slate-200/80 bg-white p-7 shadow-sm transition-transform duration-300 hover:-translate-y-1">
+                  <div className="rounded-3xl border h-full border-slate-200/80 bg-white p-5 sm:p-7 shadow-sm transition-transform duration-300 hover:-translate-y-1">
                     <div
                       className={`text-4xl font-extrabold tracking-tight sm:text-5xl ${
                         stat.accent === "saffron"
@@ -355,7 +355,7 @@ export default function HomePage() {
       </section>
 
       {/* How We Work (4-Step Process) */}
-      <section className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-12 sm:py-14 lg:py-16">
+      <section className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-10 sm:py-14 lg:py-16">
         <Reveal>
           <div className="mx-auto max-w-2xl text-center">
             <p className="text-xs font-bold tracking-widest text-dil-saffron-ink uppercase">
@@ -367,10 +367,10 @@ export default function HomePage() {
           </div>
         </Reveal>
 
-        <div className="mt-10 lg:mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="mt-7 sm:mt-10 lg:mt-12 grid gap-4 sm:grid-cols-2 sm:gap-6 lg:grid-cols-4">
           {processSteps.map((step, idx) => (
             <Reveal key={step.number} delayMs={idx * 90}>
-              <div className="relative h-full rounded-3xl border border-slate-200 bg-white p-6 shadow-sm transition-all duration-300 hover:border-dil-navy/40 hover:shadow-md">
+              <div className="relative h-full rounded-3xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6 transition-all duration-300 hover:border-dil-navy/40 hover:shadow-md">
                 <span className="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-dil-navy font-mono text-sm font-bold text-white">
                   {step.number}
                 </span>
@@ -387,7 +387,7 @@ export default function HomePage() {
       </section>
 
       {/* FAQ Section */}
-      <section className="bg-slate-50 py-12 sm:py-14 lg:py-16">
+      <section className="bg-slate-50 py-10 sm:py-14 lg:py-16">
         <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
           <Reveal>
             <div className="text-center">
@@ -400,16 +400,16 @@ export default function HomePage() {
             </div>
           </Reveal>
 
-          <Reveal delayMs={100} className="mt-10 lg:mt-12">
+          <Reveal delayMs={100} className="mt-7 sm:mt-10 lg:mt-12">
             <FaqAccordion items={faqs} />
           </Reveal>
         </div>
       </section>
 
       {/* Bottom CTA Banner */}
-      <section className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-12 sm:py-14 lg:py-16">
+      <section className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-10 sm:py-14 lg:py-16">
         <Reveal>
-          <div className="relative overflow-hidden rounded-[2.25rem] bg-dil-navy px-6 py-14 text-center text-white shadow-2xl sm:px-12 sm:py-16">
+          <div className="relative overflow-hidden rounded-[2.25rem] bg-dil-navy px-5 py-10 text-center text-white shadow-2xl sm:px-12 sm:py-16">
             <div className="tricolor-bar absolute left-0 top-0 h-1.5 w-full" />
             <p className="text-xs font-bold tracking-widest text-dil-saffron uppercase">
               {siteConfig.pronunciation}
@@ -421,17 +421,17 @@ export default function HomePage() {
               Tell us what you are planning next—our team will respond with a
               clear roadmap and tailored proposal.
             </p>
-            <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
+            <div className="mt-6 flex flex-col gap-3 sm:mt-8 sm:flex-row sm:flex-wrap sm:items-center sm:justify-center sm:gap-4">
               <Link
                 href="/contact"
-                className="group inline-flex items-center gap-2 rounded-full bg-dil-saffron-ink px-7 py-3.5 text-sm font-semibold text-white shadow-md transition-all duration-300 hover:-translate-y-0.5 hover:bg-orange-700"
+                className="group inline-flex items-center justify-center gap-2 rounded-full bg-dil-saffron-ink px-7 py-3.5 text-sm font-semibold text-white shadow-md transition-all duration-300 hover:-translate-y-0.5 hover:bg-orange-700"
               >
                 Start a Conversation
                 <ArrowRightIcon className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" />
               </Link>
               <Link
                 href="/services"
-                className="inline-flex items-center gap-2 rounded-full border border-white/25 bg-white/10 px-7 py-3.5 text-sm font-semibold text-white backdrop-blur-sm transition-colors hover:bg-white/20"
+                className="inline-flex items-center justify-center gap-2 rounded-full border border-white/25 bg-white/10 px-7 py-3.5 text-sm font-semibold text-white backdrop-blur-sm transition-colors hover:bg-white/20"
               >
                 View All Services
               </Link>

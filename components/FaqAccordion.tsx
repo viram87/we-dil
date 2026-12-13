@@ -28,7 +28,7 @@ export function FaqAccordion({ items }: { items: FaqItem[] }) {
               type="button"
               onClick={() => setOpenIndex(isOpen ? null : idx)}
               aria-expanded={isOpen}
-              className="flex w-full items-center justify-between gap-4 px-6 py-5 text-left"
+              className="flex w-full items-center justify-between gap-4 px-5 py-4 text-left sm:px-6 sm:py-5"
             >
               <span className="text-base font-semibold text-dil-navy sm:text-lg">
                 {item.question}
@@ -45,7 +45,7 @@ export function FaqAccordion({ items }: { items: FaqItem[] }) {
               }`}
             >
               <div className="overflow-hidden">
-                <p className="px-6 pb-5 text-sm leading-relaxed text-slate-600 sm:text-base">
+                <p className="px-5 pb-4 text-sm sm:px-6 sm:pb-5 leading-relaxed text-slate-600 sm:text-base">
                   {item.answer}
                 </p>
               </div>

@@ -32,7 +32,7 @@ export default function ContactPage() {
     <>
       <JsonLd data={contactJsonLd} />
 
-      <section className="bg-gradient-to-b from-slate-50 to-white py-12 sm:py-14 lg:py-16">
+      <section className="bg-gradient-to-b from-slate-50 to-white pt-5 pb-10 sm:py-14 lg:py-16">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <Reveal>
             <div className="max-w-2xl">
@@ -50,7 +50,7 @@ export default function ContactPage() {
             </div>
           </Reveal>
 
-          <div className="mt-10 lg:mt-12 grid gap-10 lg:grid-cols-12">
+          <div className="mt-7 grid gap-4 sm:mt-10 sm:gap-10 lg:mt-12 lg:grid-cols-12">
             <div className="min-w-0 lg:col-span-7">
               <Reveal delayMs={80} className="h-full">
                 <div className="h-full rounded-3xl border border-slate-200 bg-white p-5 shadow-sm sm:p-10">
@@ -70,7 +70,7 @@ export default function ContactPage() {
                     {siteConfig.pronunciation}
                   </p>
 
-                  <div className="mt-6 space-y-5">
+                  <div className="mt-5 space-y-3 sm:mt-6 sm:space-y-5">
                     <div className="flex items-center gap-3 rounded-2xl border border-slate-100 bg-slate-50 p-4 transition-colors hover:border-dil-navy/30">
                       <a
                         href={`mailto:${siteConfig.contact.email}`}
@@ -113,7 +113,7 @@ export default function ContactPage() {
                       />
                     </div>
 
-                    <div className="flex items-start gap-3.5 rounded-2xl border border-slate-100 bg-slate-50 p-4">
+                    <div className="flex items-start gap-3 rounded-2xl border border-slate-100 bg-slate-50 p-4">
                       <MapPinIcon className="mt-0.5 h-5 w-5 shrink-0 text-dil-navy" />
                       <div>
                         <div className="text-xs font-semibold text-slate-500 uppercase">

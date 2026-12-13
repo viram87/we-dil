@@ -16,10 +16,10 @@ export function Footer() {
   return (
     <footer className="relative mt-auto bg-dil-navy-dark text-slate-200">
       <div className="tricolor-bar h-1 w-full" />
-      <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
-        <div className="grid gap-10 md:grid-cols-2 lg:grid-cols-4">
+      <div className="mx-auto max-w-7xl px-4 py-10 sm:px-6 sm:py-14 lg:px-8">
+        <div className="grid grid-cols-[1.35fr_1fr] gap-x-4 gap-y-8 md:grid-cols-2 md:gap-10 lg:grid-cols-4">
           {/* Brand Column */}
-          <div className="space-y-4">
+          <div className="col-span-2 space-y-4 md:col-span-1">
             <Link
               href="/"
               className="inline-flex h-16 w-44 items-center justify-center overflow-hidden rounded-2xl bg-white px-4 py-2 shadow-sm"
@@ -126,7 +126,7 @@ export function Footer() {
           </div>
 
           {/* Contact Column */}
-          <div>
+          <div className="col-span-2 md:col-span-1">
             <h3 className="text-sm font-semibold tracking-wider text-white uppercase">
               Get in Touch
             </h3>
@@ -157,7 +157,7 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="mt-12 flex flex-col items-center justify-between gap-4 border-t border-slate-800 pt-8 text-xs text-slate-400 sm:flex-row">
+        <div className="mt-8 flex flex-col items-center justify-between gap-2 border-t border-slate-800 pt-6 sm:mt-12 sm:gap-4 sm:pt-8 text-xs text-slate-400 sm:flex-row">
           <p>
             &copy; {year} {siteConfig.name}. All rights reserved.
           </p>
