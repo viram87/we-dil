@@ -158,10 +158,389 @@ body {
   animation: spin-slow 28s linear infinite reverse;
 }
 
+/* ── Photography & Videography page ── */
+.film-grain::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.08;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+.clapper-stripes {
+  background: repeating-linear-gradient(
+    -45deg,
+    #f8fafc 0 22px,
+    #07090f 22px 44px
+  );
+}
+
+.audio-wave {
+  background:
+    repeating-linear-gradient(90deg, transparent 0 3px, #07090f 3px 5px),
+    linear-gradient(
+      180deg,
+      transparent 0 18%,
+      rgba(11, 148, 68, 0.85) 18% 82%,
+      transparent 82%
+    );
+  -webkit-mask: repeating-linear-gradient(
+    90deg,
+    #000 0 7%,
+    rgba(0, 0, 0, 0.45) 7% 11%,
+    #000 11% 19%,
+    rgba(0, 0, 0, 0.6) 19% 23%
+  );
+  mask: repeating-linear-gradient(
+    90deg,
+    #000 0 7%,
+    rgba(0, 0, 0, 0.45) 7% 11%,
+    #000 11% 19%,
+    rgba(0, 0, 0, 0.6) 19% 23%
+  );
+}
+
+@keyframes rec-blink {
+  0%,
+  55% {
+    opacity: 1;
+  }
+  56%,
+  100% {
+    opacity: 0.15;
+  }
+}
+
+@keyframes focus-pull {
+  0%,
+  100% {
+    filter: blur(0);
+  }
+  42%,
+  50% {
+    filter: blur(2px);
+  }
+}
+
+@keyframes focus-box {
+  0%,
+  100% {
+    transform: translate(-50%, -50%) scale(1);
+    opacity: 1;
+  }
+  45% {
+    transform: translate(-50%, -50%) scale(1.25);
+    opacity: 0.55;
+  }
+}
+
+@keyframes vu {
+  0%,
+  100% {
+    height: 30%;
+  }
+  50% {
+    height: 100%;
+  }
+}
+
+@keyframes playhead {
+  from {
+    left: 0%;
+  }
+  to {
+    left: 100%;
+  }
+}
+
+.animate-rec {
+  animation: rec-blink 1.2s steps(1) infinite;
+}
+
+.animate-focus-pull {
+  animation: focus-pull 7s ease-in-out infinite;
+}
+
+.animate-focus-box {
+  animation: focus-box 7s ease-in-out infinite;
+}
+
+.animate-vu {
+  height: 40%;
+  animation: vu 0.9s ease-in-out infinite;
+}
+
+.animate-playhead {
+  animation: playhead 9s linear infinite;
+}
+
+/* ── Web & IT Solutions page ── */
+.blueprint-grid {
+  background-image:
+    linear-gradient(rgba(56, 189, 248, 0.07) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(56, 189, 248, 0.07) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+.wire-shimmer {
+  position: relative;
+  overflow: hidden;
+}
+
+.wire-shimmer::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    100deg,
+    transparent 30%,
+    rgba(255, 255, 255, 0.7) 50%,
+    transparent 70%
+  );
+  transform: translateX(-100%);
+  animation: shimmer 3.2s ease-in-out infinite;
+}
+
+@keyframes shimmer {
+  to {
+    transform: translateX(100%);
+  }
+}
+
+@keyframes caret {
+  50% {
+    opacity: 0;
+  }
+}
+
+@keyframes type-line {
+  from {
+    clip-path: inset(0 100% 0 0);
+  }
+  to {
+    clip-path: inset(0 0 0 0);
+  }
+}
+
+@keyframes packet-y {
+  from {
+    top: -4px;
+  }
+  to {
+    top: calc(100% - 4px);
+  }
+}
+
+@keyframes packet-x {
+  from {
+    left: -4px;
+  }
+  to {
+    left: calc(100% - 4px);
+  }
+}
+
+@keyframes ring-draw {
+  from {
+    stroke-dashoffset: 170;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.animate-caret {
+  animation: caret 1s steps(1) infinite;
+}
+
+.animate-type-line {
+  animation: type-line 0.55s steps(22) both;
+}
+
+.animate-packet-y {
+  animation: packet-y 1.8s linear infinite;
+}
+
+.animate-packet-x {
+  animation: packet-x 1.8s linear infinite;
+}
+
+.animate-ring {
+  animation: ring-draw 1.4s ease-out both;
+}
+
+/* ── Event Management page ── */
+.truss {
+  background:
+    repeating-linear-gradient(45deg, #64748b 0 2px, transparent 2px 10px),
+    repeating-linear-gradient(-45deg, #64748b 0 2px, transparent 2px 10px),
+    #1e1b2e;
+  box-shadow: inset 0 1px 0 #94a3b8, inset 0 -1px 0 #94a3b8;
+}
+
+.led-wall {
+  background:
+    radial-gradient(circle, rgba(0, 0, 0, 0.35) 1px, transparent 1.4px) 0 0 / 5px
+      5px,
+    linear-gradient(120deg, #7e22ce, #db2777 45%, #f97316);
+  background-size: 5px 5px, 200% 200%;
+  animation: led-shift 8s ease-in-out infinite;
+  box-shadow: 0 0 40px rgba(219, 39, 119, 0.55);
+}
+
+@keyframes led-shift {
+  0%,
+  100% {
+    background-position: 0 0, 0% 50%;
+  }
+  50% {
+    background-position: 0 0, 100% 50%;
+  }
+}
+
+@keyframes beam-sway {
+  from {
+    rotate: -16deg;
+  }
+  to {
+    rotate: 16deg;
+  }
+}
+
+.animate-beam {
+  animation: beam-sway 4.5s ease-in-out infinite alternate;
+}
+
+@keyframes twinkle {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.25;
+  }
+}
+
+.animate-twinkle {
+  animation: twinkle 1.6s ease-in-out infinite;
+}
+
+.marquee-bulbs {
+  background:
+    radial-gradient(circle, #fcd34d 3px, rgba(252, 211, 77, 0.35) 4.5px, transparent 6px)
+      0 0 / 20px 20px,
+    #1a0b2e;
+  animation: bulb-chase 1.2s steps(2) infinite;
+}
+
+@keyframes bulb-chase {
+  to {
+    background-position: 10px 10px, 0 0;
+  }
+}
+
+/* ── Travel & Tourism page ── */
+.map-dots {
+  background-image: radial-gradient(rgba(120, 83, 30, 0.18) 1.2px, transparent 1.6px);
+  background-size: 14px 14px;
+}
+
+.barcode {
+  background: repeating-linear-gradient(
+    180deg,
+    #0f172a 0 2px,
+    transparent 2px 4px,
+    #0f172a 4px 5px,
+    transparent 5px 8px,
+    #0f172a 8px 11px,
+    transparent 11px 13px
+  );
+}
+
+@keyframes dash-march {
+  to {
+    stroke-dashoffset: -24;
+  }
+}
+
+.animate-dash-march {
+  animation: dash-march 1.4s linear infinite;
+}
+
+@keyframes pin-pulse {
+  0% {
+    transform: scale(0.7);
+    opacity: 0.6;
+  }
+  100% {
+    transform: scale(1.9);
+    opacity: 0;
+  }
+}
+
+.animate-pin-pulse {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: pin-pulse 2s ease-out infinite;
+}
+
+@keyframes fly {
+  from {
+    offset-distance: 0%;
+  }
+  to {
+    offset-distance: 100%;
+  }
+}
+
+.animate-fly {
+  offset-rotate: auto;
+  animation: fly 9s ease-in-out infinite alternate;
+}
+
+/* ── Digital Marketing page ── */
+.funnel-step {
+  clip-path: polygon(0 0, 100% 0, 95% 100%, 5% 100%);
+  border-radius: 0.5rem;
+}
+
+@keyframes draw-line {
+  from {
+    stroke-dashoffset: 1;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.animate-draw-line {
+  animation: draw-line 2.2s ease-out 0.3s both;
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
   }
+  .led-wall,
+  .animate-beam,
+  .animate-twinkle,
+  .marquee-bulbs,
+  .animate-dash-march,
+  .animate-pin-pulse,
+  .animate-fly,
+  .animate-draw-line,
+  .wire-shimmer::after,
+  .animate-caret,
+  .animate-type-line,
+  .animate-packet-y,
+  .animate-packet-x,
+  .animate-ring,
+  .animate-rec,
+  .animate-focus-pull,
+  .animate-focus-box,
+  .animate-vu,
+  .animate-playhead,
   .tricolor-gradient-text,
   .animate-float-slow,
   .animate-float-delayed,
