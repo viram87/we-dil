@@ -188,16 +188,16 @@ export default function HomePage() {
                       Marketing &amp; Branding
                     </Link>
                     <Link
-                      href="/services/web-and-software-development"
-                      className="rounded-xl border border-blue-200/80 bg-blue-50/70 flex items-center justify-center px-2 py-2 text-center text-balance sm:block sm:px-3 sm:text-left text-dil-navy transition-transform hover:-translate-y-0.5"
-                    >
-                      Web &amp; IT Solutions
-                    </Link>
-                    <Link
                       href="/services/event-management"
                       className="rounded-xl border border-slate-200 bg-slate-50 flex items-center justify-center px-2 py-2 text-center text-balance sm:block sm:px-3 sm:text-left text-slate-700 transition-transform hover:-translate-y-0.5"
                     >
                       Event Management
+                    </Link>
+                    <Link
+                      href="/services/web-and-software-development"
+                      className="rounded-xl border border-blue-200/80 bg-blue-50/70 flex items-center justify-center px-2 py-2 text-center text-balance sm:block sm:px-3 sm:text-left text-dil-navy transition-transform hover:-translate-y-0.5"
+                    >
+                      Web &amp; IT Solutions
                     </Link>
                     <Link
                       href="/services/travel-and-tourism"
