@@ -107,7 +107,7 @@ export async function POST(request: Request) {
     auth: { user: SMTP_USER, pass: SMTP_PASS },
   });
 
-  const to = "urvikpatel8888@gmail.com";
+  const to = "wearedil18@gmail.com";
   const from = CONTACT_FROM_EMAIL || SMTP_USER;
   const rows: [string, string][] = [
     ["Name", name],
